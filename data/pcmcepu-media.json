@@ -3,7 +3,7 @@
   "source_home": "https://www.pcmcepu.com/",
   "cloudinary_cloud": "v6hqki7m",
   "preset": "pcmsomagede_document",
-  "generated_at": "2026-11-30T10:33:00Z",
+  "generated_at": "2026-12-07T10:30:27Z",
   "pages": [
     {
       "url": "https://www.pcmcepu.com/",
@@ -102,6 +102,10 @@
       "category": "kultum"
     },
     {
+      "url": "https://www.pcmcepu.com/2026/12/keteladanan-kaum-muda-pcm-cepu-tembus-crm-award-viii-umla.html",
+      "category": "kultum"
+    },
+    {
       "url": "https://www.pcmcepu.com/2026/11/refleksi-hari-guru-nasional-2026-pembinaan-aum-pendidikan-pcm-cepu.html",
       "category": "kultum"
     },
@@ -146,10 +150,6 @@
       "category": "kultum"
     },
     {
-      "url": "https://www.pcmcepu.com/2026/10/buku-sistematika-shalat-hibah-pcm-cepu-menjemput-manisnya-salat.html",
-      "category": "kultum"
-    },
-    {
       "url": "https://www.pcmcepu.com/2026/07/agen-majalah-suara-muhammadiyah-pcm-cepu.html",
       "category": "kultum"
     },
@@ -159,10 +159,6 @@
     },
     {
       "url": "https://www.pcmcepu.com/2026/07/ayo-ikuti-senam-lansia-bersama-scc.html",
-      "category": "kultum"
-    },
-    {
-      "url": "https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html",
       "category": "kultum"
     },
     {
@@ -210,20 +206,44 @@
       "category": "kultum"
     },
     {
+      "url": "https://www.pcmcepu.com/search/label/MEBP?&max-results=6",
+      "category": "kultum"
+    },
+    {
+      "url": "https://www.pcmcepu.com/search/label/kegiatan%20ortom?&max-results=6",
+      "category": "kultum"
+    },
+    {
       "url": "https://www.pcmcepu.com/2026/05/jamaah-masjid-taqwa-cepu-laksanakan.html",
       "category": "kultum"
     },
     {
-      "url": "https://www.pcmcepu.com/2025/03/kajian-dan-buka-puasa-bersama-di_20.html",
+      "url": "https://www.pcmcepu.com/search/label/Artikel?&max-results=6",
       "category": "kultum"
     },
     {
-      "url": "https://www.pcmcepu.com/2026/07/siasat-mbah-topo-kaderisasi-muhammadiyah-cepu.html",
+      "url": "https://www.pcmcepu.com/search/label/Artikel",
       "category": "kultum"
     },
     {
-      "url": "https://www.pcmcepu.com/2026/02/al-quran-surah-9-at-taubah-ayat-1-129.html",
-      "category": "al-quran"
+      "url": "https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html",
+      "category": "kultum"
+    },
+    {
+      "url": "https://www.pcmcepu.com/2026/03/muhammadiyah-peduli-yatim-piatu.html",
+      "category": "kultum"
+    },
+    {
+      "url": "https://www.pcmcepu.com/2025/03/pcm-cepu-turut-berduka-cita-atas.html",
+      "category": "kultum"
+    },
+    {
+      "url": "https://www.pcmcepu.com/2026/09/pembentukan-tim-pelestarian-lingkungan-pcm-cepu.html",
+      "category": "kultum"
+    },
+    {
+      "url": "https://www.pcmcepu.com/search/label/Sejarah%20Muhammadiyah%20Cepu?&max-results=6",
+      "category": "kultum"
     }
   ],
   "assets": [
@@ -3078,6 +3098,20 @@
       "status": "migrated"
     },
     {
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKzNX9Rsb93-IOCufxAS0UGI4IgqIsn2VxG-cMM43NypH28GIR-xythdiM5MM3BzKUVzky50K-pn8V1RgXc79dN8uMyHnzNA6mWjMviuKCP-zQDDR6xRAER4MbNwIz9wUS6lqgJmn6pzd-sWW7FJQmtwvgWBSa6S10X4umBTYcREOkyzhWDVzqmoVhI_iY/w400-h225-p-k-no-nu/delegasi-pcm-cepu-crm-award-viii-umla-lamongan.jpeg",
+      "kind": "image",
+      "category": "kultum",
+      "pages": [
+        "https://www.pcmcepu.com/",
+        "https://www.pcmcepu.com/search/label/Artikel?&max-results=6",
+        "https://www.pcmcepu.com/search/label/Artikel"
+      ],
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1796639427/delegasi-pcm-cepu-crm-award-viii-umla-lamongan_rphefh.jpg",
+      "public_id": "delegasi-pcm-cepu-crm-award-viii-umla-lamongan_rphefh",
+      "resource_type": "image",
+      "status": "migrated"
+    },
+    {
       "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjFI-_55TJ7rzw4PPigN7vDNFVVl3pzhx4eJHttJIKktofkc0AJQJL8sJ1KA8aJ10iWHWP0e5O6H5tPUALcwv9pr3VWb6fo5xx8z2WjfIKFp6mRdoqY7SsA1D_FjhhvfuDw4eg-9VBxrf_8aVfXHd0AQZppnf8c4qoODujK0Abgfh1qyqOCfhC_Ve-h1JSX/w400-h225-p-k-no-nu/upacara-hari-guru-nasional-2026-smk-muhammadiyah-2-cepu.jpeg",
       "kind": "image",
       "category": "kultum",
@@ -3211,18 +3245,6 @@
       ],
       "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427135/foto-bersama-pembekalan-pimpinan-ranting-baru-pcm-cepu_gucrvr.jpg",
       "public_id": "foto-bersama-pembekalan-pimpinan-ranting-baru-pcm-cepu_gucrvr",
-      "resource_type": "image",
-      "status": "migrated"
-    },
-    {
-      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgA2kB8IP0sLcLgPDPXWfsOPXrrUJ4pZ_NWTdcrEThdzDvENwKEMK4r00wcUdcpa4r3pFMZsl-lGMmgm2AFQlBjLXxD4skyBZ_mT-7Yi2H0G0_lPngd5Ju3n02qKcjFomFbmOp5pH8yWBn5T1oQVvuB9STGMDimI-kgickkpMrau1Fwrxckyx6G7sMI7vj/w400-h225-p-k-no-nu/sampul-buku-sistematika-shalat-ahmad-suharto-pcm-cepu.jpeg",
-      "kind": "image",
-      "category": "kultum",
-      "pages": [
-        "https://www.pcmcepu.com/"
-      ],
-      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427135/sampul-buku-sistematika-shalat-ahmad-suharto-pcm-cepu_jrp7vl.jpg",
-      "public_id": "sampul-buku-sistematika-shalat-ahmad-suharto-pcm-cepu_jrp7vl",
       "resource_type": "image",
       "status": "migrated"
     },
@@ -4669,6 +4691,58 @@
       "status": "migrated"
     },
     {
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjFI-_55TJ7rzw4PPigN7vDNFVVl3pzhx4eJHttJIKktofkc0AJQJL8sJ1KA8aJ10iWHWP0e5O6H5tPUALcwv9pr3VWb6fo5xx8z2WjfIKFp6mRdoqY7SsA1D_FjhhvfuDw4eg-9VBxrf_8aVfXHd0AQZppnf8c4qoODujK0Abgfh1qyqOCfhC_Ve-h1JSX/w263-h263-p-k-no-nu/upacara-hari-guru-nasional-2026-smk-muhammadiyah-2-cepu.jpeg",
+      "kind": "image",
+      "category": "kultum",
+      "pages": [
+        "https://www.pcmcepu.com/",
+        "https://www.pcmcepu.com/2026/05/teknis-pengiriman-naskah.html",
+        "https://www.pcmcepu.com/p/daftar-ranting-muhammadiyah-cepu.html",
+        "https://www.pcmcepu.com/p/daftar-ranting-aisyiyah-cepu.html",
+        "https://www.pcmcepu.com/p/dokumen-pcm-cepu.html",
+        "https://www.pcmcepu.com/p/daftar-masjid-dan-musala-binaan.html",
+        "https://www.pcmcepu.com/p/quranmu-muhammadiyah.html",
+        "https://www.pcmcepu.com/p/pustaka-digital-download-naskah-khutbah.html",
+        "https://www.pcmcepu.com/p/kumpulan-hadits-lengkap-bukhari-dan.html",
+        "https://www.pcmcepu.com/p/tafsir-ibnu-katsir-digital-lengkap.html",
+        "https://www.pcmcepu.com/p/kalender-hijriah-global-tunggal-khgt.html",
+        "https://www.pcmcepu.com/2026/12/keteladanan-kaum-muda-pcm-cepu-tembus-crm-award-viii-umla.html",
+        "https://www.pcmcepu.com/2026/11/refleksi-hari-guru-nasional-2026-pembinaan-aum-pendidikan-pcm-cepu.html",
+        "https://www.pcmcepu.com/2026/11/staim-blora-wisuda-89-sarjana-ke-35-transformasi-institut.html",
+        "https://www.pcmcepu.com/2026/11/jambore-muhammadiyah-cepu-milad-114-bersama-satukan-bangsa.html",
+        "https://www.pcmcepu.com/2026/11/sebersih-apa-karakter-kita-menjaga-kebersihan-kelas-di-era-ai-hertinawati.html",
+        "https://www.pcmcepu.com/2026/11/jambore-muhammadiyah-cepu-13-15-november-2026-milad-114.html",
+        "https://www.pcmcepu.com/2026/11/silaturahmi-akbar-fgm-jawa-tengah-edutorium-ums.html",
+        "https://www.pcmcepu.com/2026/11/pesantren-at-tajdid-sukses-gelar-smartfest-2026.html",
+        "https://www.pcmcepu.com/2026/10/rapat-koordinasi-lintas-agama-kecamatan-cepu-2026-merajut-keberagaman.html",
+        "https://www.pcmcepu.com/2026/10/pembinaan-guru-aum-pendidikan-pcm-cepu-spmi-digitalisasi-ekologi.html",
+        "https://www.pcmcepu.com/2026/10/kajian-prm-balun-sawahan-cepu-mencabut-akar-penyakit-hati.html",
+        "https://www.pcmcepu.com/2026/10/pembekalan-bakal-calon-pimpinan-ranting-baru-pcm-cepu.html",
+        "https://www.pcmcepu.com/2026/07/agen-majalah-suara-muhammadiyah-pcm-cepu.html",
+        "https://www.pcmcepu.com/2026/07/kbihu-pcm-cepu-telah-dibuka-segera.html",
+        "https://www.pcmcepu.com/2026/07/ayo-ikuti-senam-lansia-bersama-scc.html",
+        "https://www.pcmcepu.com/2026/07/rs-pku-muhammadiyah-cepu-menjadikan.html",
+        "https://www.pcmcepu.com/2026/07/smk-muhammadiyah-2-cepu-mengenal-lebih.html",
+        "https://www.pcmcepu.com/2026/07/smk-muhammadiyah-1-cepu-mengenal-lebih.html",
+        "https://www.pcmcepu.com/2026/07/sma-muhammadiyah-cepu-menyongsong-masa.html",
+        "https://www.pcmcepu.com/2026/07/smp-mbs-cepu-membangun-generasi-cerdas.html",
+        "https://www.pcmcepu.com/2026/07/slb-muhammadiyah-cepu-menjemput-harapan.html",
+        "https://www.pcmcepu.com/2026/07/sd-muhammadiyah-cepu-fondasi-terbaik.html",
+        "https://www.pcmcepu.com/2026/07/mi-muhammadiyah-balun-cepu-sekolah.html",
+        "https://www.pcmcepu.com/2026/07/tk-aba-1-cepu-membangun-generasi-cerdas.html",
+        "https://www.pcmcepu.com/2026/07/tk-aba-2-cepu-tempat-terbaik-tumbuh.html",
+        "https://www.pcmcepu.com/2026/05/jamaah-masjid-taqwa-cepu-laksanakan.html",
+        "https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html",
+        "https://www.pcmcepu.com/2026/03/muhammadiyah-peduli-yatim-piatu.html",
+        "https://www.pcmcepu.com/2025/03/pcm-cepu-turut-berduka-cita-atas.html",
+        "https://www.pcmcepu.com/2026/09/pembentukan-tim-pelestarian-lingkungan-pcm-cepu.html"
+      ],
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1796639428/upacara-hari-guru-nasional-2026-smk-muhammadiyah-2-cepu_kdyhj8.jpg",
+      "public_id": "upacara-hari-guru-nasional-2026-smk-muhammadiyah-2-cepu_kdyhj8",
+      "resource_type": "image",
+      "status": "migrated"
+    },
+    {
       "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4HLZtY5lFvB_UIX0KNe7RNlWRTA7hoz-bk33F791jN5DOdoTdG0PaoC5x64M3Oqx9ppzK8QxR2VtVQH14NxYqWy_UKpP8FP_ErapwSWIZ-TTdKxQyC6TMvFP0hwzFOuukEIdC7N6csYZhrEWDgptoim5seVxo2QM7xkgMBVwnLEOc2agGoE0VUcvhzGT3/w263-h263-p-k-no-nu/silaturahmi-akbar-fgm-jawa-tengah-edutorium-ums.jpeg",
       "kind": "image",
       "category": "kultum",
@@ -4905,246 +4979,6 @@
       ],
       "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427143/silaturahmi-akbar-fgm-jawa-tengah-edutorium-ums_ax2tvf.jpg",
       "public_id": "silaturahmi-akbar-fgm-jawa-tengah-edutorium-ums_ax2tvf",
-      "resource_type": "image",
-      "status": "migrated"
-    },
-    {
-      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzlB42Ez5CgjUdIiNobR6of2WBSTHTHBboWt1k9WmvGtmnjwvQE42hChAOR38XDf93-kZ6iNAXzjmUaQRTHV2T-mRFQHBE5KVofKZE_-zgpJFs9IvuWL1-vc-LScPhSsSAd350jiQsRlbKL50Ci__zkjS5CVrT9ShuNZDb4OWRysxSSORhwyhPOosx3q4/w263-h263-p-k-no-nu/1.jpg",
-      "kind": "image",
-      "category": "kultum",
-      "pages": [
-        "https://www.pcmcepu.com/",
-        "https://www.pcmcepu.com/p/daftar-masjid-dan-musala-binaan.html",
-        "https://www.pcmcepu.com/p/quranmu-muhammadiyah.html",
-        "https://www.pcmcepu.com/p/kumpulan-hadits-lengkap-bukhari-dan.html",
-        "https://www.pcmcepu.com/2026/11/jambore-muhammadiyah-cepu-milad-114-bersama-satukan-bangsa.html",
-        "https://www.pcmcepu.com/2026/11/sebersih-apa-karakter-kita-menjaga-kebersihan-kelas-di-era-ai-hertinawati.html",
-        "https://www.pcmcepu.com/2026/11/jambore-muhammadiyah-cepu-13-15-november-2026-milad-114.html",
-        "https://www.pcmcepu.com/2026/11/silaturahmi-akbar-fgm-jawa-tengah-edutorium-ums.html",
-        "https://www.pcmcepu.com/2026/11/pesantren-at-tajdid-sukses-gelar-smartfest-2026.html",
-        "https://www.pcmcepu.com/2026/10/kajian-prm-balun-sawahan-cepu-mencabut-akar-penyakit-hati.html",
-        "https://www.pcmcepu.com/2026/10/pembahasan-andalalin-klinik-latifah-cepu-aisyiyah-dinrumkimhub-blora.html",
-        "https://www.pcmcepu.com/2026/10/pembekalan-mubaligh-dai-pcm-cepu-ketarjihan-dakwah-digital.html",
-        "https://www.pcmcepu.com/2026/07/kbihu-pcm-cepu-telah-dibuka-segera.html",
-        "https://www.pcmcepu.com/2026/07/ayo-ikuti-senam-lansia-bersama-scc.html",
-        "https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html",
-        "https://www.pcmcepu.com/2026/07/rs-pku-muhammadiyah-cepu-menjadikan.html",
-        "https://www.pcmcepu.com/2026/07/smk-muhammadiyah-2-cepu-mengenal-lebih.html",
-        "https://www.pcmcepu.com/2026/07/smk-muhammadiyah-1-cepu-mengenal-lebih.html",
-        "https://www.pcmcepu.com/2026/07/slb-muhammadiyah-cepu-menjemput-harapan.html",
-        "https://www.pcmcepu.com/2026/07/sd-muhammadiyah-cepu-fondasi-terbaik.html",
-        "https://www.pcmcepu.com/2026/07/tk-aba-1-cepu-membangun-generasi-cerdas.html",
-        "https://www.pcmcepu.com/2026/07/tk-aba-2-cepu-tempat-terbaik-tumbuh.html",
-        "https://www.pcmcepu.com/2025/05/pleno-pca-cepu-periode-2022-2027.html",
-        "https://www.pcmcepu.com/2025/05/ketua-prm-se-kecamatan-cepu-periode.html",
-        "https://www.pcmcepu.com/2025/06/formatur-pcna-periode-2022-2027.html",
-        "https://www.pcmcepu.com/2026/07/catatan-jenaka-dan-momen-berkesan.html",
-        "https://www.pcmcepu.com/2026/07/materi-ketujuh-baitul-arqam-pcm-cepu.html",
-        "https://www.pcmcepu.com/2026/07/materi-fathul-qulub-baitul-arqam-pcm.html",
-        "https://www.pcmcepu.com/2026/07/baitul-arqam-pcm-cepu-2026-tegaskan.html",
-        "https://www.pcmcepu.com/2026/07/materi-keenam-baitul-arqam-pcm-cepu-ust.html",
-        "https://www.pcmcepu.com/2026/07/materi-kelima-baitul-arqam-pcm-cepu-ust.html",
-        "https://www.pcmcepu.com/2026/04/silaturahim-halal-bi-halal-1447-h.html",
-        "https://www.pcmcepu.com/2026/03/1800-jamaah-padati-sholat-idul-fitri.html",
-        "https://www.pcmcepu.com/2026/03/kajian-ahad-pagi-ramadan-di-penghujung.html",
-        "https://www.pcmcepu.com/2026/03/kajian-ahad-pagi-memaknai-nuzulul-quran.html",
-        "https://www.pcmcepu.com/2026/03/muhammadiyah-peduli-yatim-piatu.html",
-        "https://www.pcmcepu.com/2025/05/pentasyarufan-beasiswa-mentari-lazismu.html",
-        "https://www.pcmcepu.com/2025/03/pentasyarufan-santunan-mualaf-oleh.html",
-        "https://www.pcmcepu.com/2025/03/kegiatan-tabligh-dan-tasyaruf-ramadhan.html",
-        "https://www.pcmcepu.com/2025/03/pengukuhan-pimpinan-cabang-aisyiyah.html",
-        "https://www.pcmcepu.com/2025/03/kajian-dan-buka-puasa-bersama-di_20.html",
-        "https://www.pcmcepu.com/2025/03/kebahagiaan-ramadhan-lazismu-pcm-cepu.html",
-        "https://www.pcmcepu.com/2025/03/tabligh-ramadhan-di-masjid-al-amanah.html",
-        "https://www.pcmcepu.com/2025/03/lazismu-pku-muhammadiyah-cepu-gelar.html",
-        "https://www.pcmcepu.com/2026/07/masjid-al-amin-tambakromo-cepu-menjadi.html",
-        "https://www.pcmcepu.com/2026/04/muhammadiyah-itu-sering-ditolak-bukan.html",
-        "https://www.pcmcepu.com/2025/03/pcm-cepu-turut-berduka-cita-atas.html",
-        "https://www.pcmcepu.com/2024/07/drs-h-sutopo-tokoh-muhammadiyah-cepu.html",
-        "https://www.pcmcepu.com/2024/07/mbah-roziqin-tokoh-muhammadiyah-cepu.html",
-        "https://www.pcmcepu.com/2026/10/kajian-ahad-pagi-pcm-cepu-memahami.html",
-        "https://www.pcmcepu.com/2026/09/tanya-tarjih-prm-nglanjuk-menghidupkan-esensi-salat.html",
-        "https://www.pcmcepu.com/2026/09/kajian-al-islam-dan-kemuhammadiyahan-rs.html",
-        "https://www.pcmcepu.com/2026/09/kajian-ahad-pagi-pcm-cepu-mencari.html",
-        "https://www.pcmcepu.com/2026/01/materi-kultum-30-hari-bulan-ramadhan.html",
-        "https://www.pcmcepu.com/2026/01/menutup-ramadhan-dengan-istiqamah.html",
-        "https://www.pcmcepu.com/2026/01/memanfaatkan-waktu-dengan-amal-shalih.html",
-        "https://www.pcmcepu.com/2026/01/ramadhan-dan-semangat-berbagi-sedekah.html",
-        "https://www.pcmcepu.com/2026/01/puasa-latihan-pengendalian-emosi.html",
-        "https://www.pcmcepu.com/2026/01/ramadhan-dan-pembersihan-jiwa-tazkiyatun-nafs.html",
-        "https://www.pcmcepu.com/2026/01/jangan-biarkan-puasa-tanpa-pahala.html",
-        "https://www.pcmcepu.com/2026/01/ramadhan-keseimbangan-ibadah-dan-aktivitas.html",
-        "https://www.pcmcepu.com/2026/01/menggapai-lailatul-qadar-iman-amal.html",
-        "https://www.pcmcepu.com/2026/01/keutamaan-memberi-makan-orang-berpuasa.html",
-        "https://www.pcmcepu.com/2026/01/nuzulul-quran-cahaya-hidup.html",
-        "https://www.pcmcepu.com/2026/04/materi-khutbah-jumat-isra-miraj.html",
-        "https://www.pcmcepu.com/2026/04/materi-khutbah-jumat-bisnis-ala.html",
-        "https://www.pcmcepu.com/2026/04/materi-khutbah-jumat-membersihkan-hati.html",
-        "https://www.pcmcepu.com/2026/03/materi-khutbah-idul-fitri-menjaga-buah.html",
-        "https://www.pcmcepu.com/2026/03/khutbah-idul-fitri-menjaga-amal.html",
-        "https://www.pcmcepu.com/2026/03/materi-khutbah-idul-fitri-mewujudkan.html",
-        "https://www.pcmcepu.com/2026/03/materi-khutbah-idul-fitri-spirit.html",
-        "https://www.pcmcepu.com/2026/03/materi-khutbah-idul-fitri-1447-makna.html",
-        "https://www.pcmcepu.com/2026/10/pcm-cepu-dampingi-ikrar-wakaf-masjid-ummul-mukminin-pcm-sambong.html",
-        "https://www.pcmcepu.com/2026/10/arahan-strategis-pdm-blora-gerakan-berkemajuan-pcm-cepu.html",
-        "https://www.pcmcepu.com/2026/09/pembinaan-guru-muhammadiyah-cepu-5-pesan-kunci-pendidik-berkemajuan.html",
-        "https://www.pcmcepu.com/2026/09/pembentukan-tim-pelestarian-lingkungan-pcm-cepu.html",
-        "https://www.pcmcepu.com/2026/08/sinergi-pcm-cepu-wujudkan-satu-cabang.html",
-        "https://www.pcmcepu.com/2026/08/expo-lpcr-jateng-2026-pemuda-muhammadiyah-cepu.html",
-        "https://www.pcmcepu.com/2026/08/pcm-cepu-presentasikan-tiga-program.html",
-        "https://www.pcmcepu.com/2026/08/pcm-cepu-ikuti-pembukaan-rakerwil-expo.html",
-        "https://www.pcmcepu.com/2026/08/turba-pdm-blora-dan-aktivasi-agen.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-al-fatihah-ayat-1-7.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-al-baqarah-ayat-1-286.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-4-nisa-ayat-1-176.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-6-al-anam-ayat-1-165.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-7-al-araf-ayat-1-206.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-10-yunus-ayat-1-109.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-11-hud-ayat-1-123.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-12-yusuf-ayat-1-111.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-13-ar-rad-ayat-1-43.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-14-ibrahim-ayat-1-52.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-15-al-hijr-ayat-1-99.html",
-        "https://www.pcmcepu.com/2025/05/dr-hari-kurniawan-sp-og.html",
-        "https://www.pcmcepu.com/2025/05/suharto-st.html",
-        "https://www.pcmcepu.com/2025/05/sampan-skom-mm.html",
-        "https://www.pcmcepu.com/2025/05/ahmad-furqony-sag-mpdi.html",
-        "https://www.pcmcepu.com/2025/05/nur-sahlul-mubarok-shi.html",
-        "https://www.pcmcepu.com/2025/05/drs-budi-prasetyo.html",
-        "https://www.pcmcepu.com/2025/05/drs-h-mariya-mpd.html",
-        "https://www.pcmcepu.com/2026/07/ikhtiar-pcm-cepu-menjaga-arus-dakwah-al.html",
-        "https://www.pcmcepu.com/2024/11/bakti-edukasi-pimpinan-ranting-ipm-smk.html",
-        "https://www.pcmcepu.com/2023/03/pembukaan-tpq-fastabiqul-khoirot-3-pcm.html",
-        "https://www.pcmcepu.com/2026/07/sinergi-ekonomi-umat-mebp-pcm-cepu.html",
-        "https://www.pcmcepu.com/2026/07/inovasi-pelayanan-publik-muhammadiyah.html",
-        "https://www.pcmcepu.com/2026/07/materi-keempat-baitul-arqam-pcm-cepu.html",
-        "https://www.pcmcepu.com/2026/04/tafsir-surah-al-isra-ayat-27-memahami.html",
-        "https://www.pcmcepu.com/2026/03/kultum-keutamaan-sholat-subuh-berjamaah.html",
-        "https://www.pcmcepu.com/2026/03/khultum-memanfaatkan-sisa-ramadhan-agar.html",
-        "https://www.pcmcepu.com/2026/03/bakti-sosial-pasar-murah-dan-pengobatan.html",
-        "https://www.pcmcepu.com/2026/03/pasar-murah-ramadhan-1447-h-di-musholla.html",
-        "https://www.pcmcepu.com/2025/03/kegiatan-iktikaf-di-masjid-al-hikmah.html",
-        "https://www.pcmcepu.com/2025/03/kajian-ahad-pagi-semarak-dakwah.html",
-        "https://www.pcmcepu.com/2025/03/kajian-dan-buka-bersama-di-mushola-al.html",
-        "https://www.pcmcepu.com/2025/03/kajian-dan-buka-puasa-bersama-di_18.html",
-        "https://www.pcmcepu.com/2025/03/pengajian-dan-buka-puasa-bersama-di_13.html",
-        "https://www.pcmcepu.com/2025/03/kajian-dan-buka-puasa-bersama-di_12.html",
-        "https://www.pcmcepu.com/2026/08/kajian-ahad-pagi-pcm-cepu-kemerdekaan.html",
-        "https://www.pcmcepu.com/2026/08/keseimbangan-syukur-sabar-kajian-mutiara-jumat-cepu.html",
-        "https://www.pcmcepu.com/2026/08/otokritik-passion-dalam-beragama-kajian-pcm-cepu.html",
-        "https://www.pcmcepu.com/2026/05/kajian-rutin-bulanan-prm-pca-cepu.html",
-        "https://www.pcmcepu.com/2026/04/kajian-rutin-bulanan-prm-dan-pra-cepu.html",
-        "https://www.pcmcepu.com/2026/03/kultum-tiga-golongan-orang-yang.html",
-        "https://www.pcmcepu.com/2026/04/pembinaan-guru-dan-karyawan-aum.html",
-        "https://www.pcmcepu.com/2024/07/struktur-pc-pemuda-muhammadiyah-periode.html",
-        "https://www.pcmcepu.com/2024/07/bekal-menuju-kematian-kajian-ranting.html",
-        "https://www.pcmcepu.com/2026/01/materi-khutbah-jumat-bulan-februari-2026.html",
-        "https://www.pcmcepu.com/2026/01/memperbaiki-hubungan-dengan-sesama.html",
-        "https://www.pcmcepu.com/2026/03/materi-khutbah-jumat-menghidupkan.html",
-        "https://www.pcmcepu.com/2026/03/adakah-takbir-dalam-khutbah-idul-fitri.html",
-        "https://www.pcmcepu.com/2026/07/akselerasi-tata-kelola-pcm-cepu.html",
-        "https://www.pcmcepu.com/2026/08/refleksi-kemerdekaan-pemuda-muhammadiyah-cepu-5-penjajah.html",
-        "https://www.pcmcepu.com/2026/08/kajian-ahad-pagi-pcm-cepu-menyelaraskan.html",
-        "https://www.pcmcepu.com/2026/02/khutbah-jumat-ramdhan-1447-2026.html",
-        "https://www.pcmcepu.com/2026/02/peletakan-batu-pertama-klinik-latifah.html",
-        "https://www.pcmcepu.com/2026/01/isra-miraj-sebagai-momentum-refleksi.html",
-        "https://www.pcmcepu.com/2025/05/kajian-rutin-prm-balun-sawahan-iman-dan.html",
-        "https://www.pcmcepu.com/2025/03/kajian-dan-buka-puasa-bersama-di.html",
-        "https://www.pcmcepu.com/2026/09/jumat-berkah-aisyiyah-cepu-hadirkan.html",
-        "https://www.pcmcepu.com/2026/06/kajian-bulanan-prm-dan-pra-cepu.html",
-        "https://www.pcmcepu.com/2025/05/kajian-aisyiyah-rs-pku-muhammadiyah.html",
-        "https://www.pcmcepu.com/2024/11/kajian-ahad-pagi-masjid-alhikmah-cepu.html",
-        "https://www.pcmcepu.com/2023/03/pembekalan-dai-korp-mubaligh-pcm-cepu.html",
-        "https://www.pcmcepu.com/2026/07/apakah-aum-kita-surga-bagi-koruptor.html",
-        "https://www.pcmcepu.com/2024/11/pengukuhan-prm-se-kecamatan-cepu-dan.html",
-        "https://www.pcmcepu.com/2024/08/pengukuhan-pcm-dan-pca-cepu-periode.html",
-        "https://www.pcmcepu.com/2026/07/materi-ketiga-baitul-arqam-pcm-cepu-ust.html",
-        "https://www.pcmcepu.com/2026/03/kultum-amalan-amalan-yang-mengundang.html",
-        "https://www.pcmcepu.com/2026/03/khutbah-idul-fitri-mencapai-ketaqwaan.html",
-        "https://www.pcmcepu.com/2025/03/semarak-dakwah-ramadhan-pcm-dan-pca.html",
-        "https://www.pcmcepu.com/2026/03/kultum-mensyukuri-kesempatan-hidup.html",
-        "https://www.pcmcepu.com/2026/03/kultum-syukur-jadi-kunci-hati-bahagia.html",
-        "https://www.pcmcepu.com/2026/08/inovasi-kkn-staim-blora-jelantah-bunga-telang.html",
-        "https://www.pcmcepu.com/2026/08/epistemologi-bayani-burhani-irfani-kajian-ranting-basrika.html",
-        "https://www.pcmcepu.com/2024/07/musycab-pimpinan-cabang-pemuda.html",
-        "https://www.pcmcepu.com/2026/01/ramadhan-dan-kepedulian-sosial.html",
-        "https://www.pcmcepu.com/2026/03/memaksimalkan-amalan-di-sepuluh-hari.html",
-        "https://www.pcmcepu.com/2026/07/dari-cepu-untuk-maroko-saat-nilai.html",
-        "https://www.pcmcepu.com/2026/07/hancurkan-stigma-vokasi-siswa-tkj.html",
-        "https://www.pcmcepu.com/2026/07/semangat-ibadah-yang-fluktuatif-menjaga.html",
-        "https://www.pcmcepu.com/2026/02/festival-semarak-dakwah-ramadhan.html",
-        "https://www.pcmcepu.com/2026/01/ujian-kenaikan-tingkat-tapak-suci-attajdid-blora.html",
-        "https://www.pcmcepu.com/2025/03/pengajian-dan-buka-puasa-bersama-di.html",
-        "https://www.pcmcepu.com/2025/05/sakit-rahmat-yang-tak-kasat-mata.html",
-        "https://www.pcmcepu.com/2023/03/kisah-ibrahim-dan-lelaki-pendosa-yang.html",
-        "https://www.pcmcepu.com/2024/08/pengukuhan-pca-cepu-beserta-anggota.html",
-        "https://www.pcmcepu.com/2026/07/menjadi-muslim-sejati-dengan-menjauhi.html",
-        "https://www.pcmcepu.com/2026/05/jamaah-masjid-taqwa-cepu-laksanakan.html",
-        "https://www.pcmcepu.com/2026/06/prm-nglanjuk-rutin-gelar-kajian-tanya.html",
-        "https://www.pcmcepu.com/2026/02/prm-ngroto-gelar-kajian-rutin-bulanan.html",
-        "https://www.pcmcepu.com/2023/04/kegiatan-bakti-sosial-dan-pengobatan.html",
-        "https://www.pcmcepu.com/2025/03/pcm-cepu-ikuti-kajian-ramadhan-dan.html",
-        "https://www.pcmcepu.com/2025/06/cahaya-al-kahfi-menghidupkan-iman-di.html",
-        "https://www.pcmcepu.com/2026/08/tanya-tarjih-prm-nglanjuk-panduan-salat-hpt.html",
-        "https://www.pcmcepu.com/2024/05/musycab-muhammadiyah-cepu-periode.html",
-        "https://www.pcmcepu.com/2026/01/puasa-menahan-diri-dari-haram-dan-syubhat.html",
-        "https://www.pcmcepu.com/2026/08/tanya-tarjih-prm-nglanjuk-mandi-junub.html",
-        "https://www.pcmcepu.com/2026/03/tuntunan-salat-gerhana-kusuf-khusuf.html",
-        "https://www.pcmcepu.com/2026/03/materi-khutbah-idul-fitri-1447-h.html",
-        "https://www.pcmcepu.com/2026/07/pcm-cepu-ikuti-proses-penilaian-cabang.html",
-        "https://www.pcmcepu.com/2026/09/kajian-pekanan-pemuda-muhammadiyah-cepu.html",
-        "https://www.pcmcepu.com/2026/01/praktek-rukti-jenazah-muhammadiyah-cepu-januari-2026.html",
-        "https://www.pcmcepu.com/2025/03/pengajian-ahad-pagi-di-masjid-al-hikmah.html",
-        "https://www.pcmcepu.com/2025/05/memaafkan-jalan-menuju-kedamaian-jiwa.html",
-        "https://www.pcmcepu.com/2024/11/rapat-rutin-prm-cepu-jumat-29-november.html",
-        "https://www.pcmcepu.com/2024/08/kajian-ahad-pagi-masjid-alhikmah-cepu_11.html",
-        "https://www.pcmcepu.com/2026/05/ramuan-anti-anxiety-tauhid-dan-kerasnya.html",
-        "https://www.pcmcepu.com/2026/06/ketika-keuntungan-bertemu-hati-nurani.html",
-        "https://www.pcmcepu.com/2023/03/hadits-memelihara-sunnah.html",
-        "https://www.pcmcepu.com/2025/03/memahami-makna-jihad-yang-lebih-luas.html",
-        "https://www.pcmcepu.com/2025/06/kajian-rutin-prm-megalrejo-bertahan.html",
-        "https://www.pcmcepu.com/2024/08/pengukuhan-pcm-dan-pca-cepu-beserta.html",
-        "https://www.pcmcepu.com/2024/05/musypimcab-muhammadiyah-cepu-muktamar.html",
-        "https://www.pcmcepu.com/2023/12/musycab-pimpinan-cabang-aisyiyah-cepu.html",
-        "https://www.pcmcepu.com/2026/01/meneladani-akhlak-rasulullah-di-bulan-puasa.html",
-        "https://www.pcmcepu.com/2026/03/manajemen-perut-kajian-ahad-pagi.html",
-        "https://www.pcmcepu.com/2026/09/kajian-bulanan-prm-megalrejo.html",
-        "https://www.pcmcepu.com/2025/07/prestasi-membanggakan-atlet-tapak-suci.html",
-        "https://www.pcmcepu.com/2025/05/tapak-suci-blora-cup-2025-cabang-cepu.html",
-        "https://www.pcmcepu.com/2026/01/kajian-ahad-pagi-pcm-muhammadiyah-cepu-al-bayyinah-al-baqarah-147.html",
-        "https://www.pcmcepu.com/2025/03/kajian-dan-buka-puasa-bersama-memahami.html",
-        "https://www.pcmcepu.com/2026/01/menentukan-arah-perjalanan-mengapa.html",
-        "https://www.pcmcepu.com/2026/01/filosofi-hujan-dan-air-mata.html",
-        "https://www.pcmcepu.com/2026/01/mengejar-mimpi-dengan-elegan-kekuatan.html",
-        "https://www.pcmcepu.com/2026/01/tenang-dalam-genggaman-nya.html",
-        "https://www.pcmcepu.com/2026/01/pertolongan-allah-datang-melalui.html",
-        "https://www.pcmcepu.com/2026/01/tak-semua-yang-pahit-adalah-racun.html",
-        "https://www.pcmcepu.com/2026/01/berbuat-baik-dengan-batas-antara.html",
-        "https://www.pcmcepu.com/2026/01/kekuatan-sejati-tegak-karena-akar-bukan.html",
-        "https://www.pcmcepu.com/2023/03/ramadhan-berbagi-bersama-lazismu-cabang.html",
-        "https://www.pcmcepu.com/2025/03/kajian-dan-buka-bersama-di-masjid-taqwa.html",
-        "https://www.pcmcepu.com/2025/06/kajian-iphi-cepu-hidup-penuh-syukur-dan.html",
-        "https://www.pcmcepu.com/2024/05/kajian-ahad-pagi-masjid-alhikmah-cepu.html",
-        "https://www.pcmcepu.com/2023/12/kajian-ahad-pagi-ustadz-muhaimin-sag.html",
-        "https://www.pcmcepu.com/2026/01/tadarus-alquran-menghidupkan-hati-yang-lupa.html",
-        "https://www.pcmcepu.com/2025/12/bacaan-sholat-menurut-pemahaman.html",
-        "https://www.pcmcepu.com/2026/03/kultum-muhasabah-diri-jalan-menuju.html",
-        "https://www.pcmcepu.com/2026/09/sma-at-tajdid-muhammadiyah-blora-sabet-5-gelar-mapsi-2026.html",
-        "https://www.pcmcepu.com/2025/06/kajian-umum-ahad-pagi-di-masjid-al.html",
-        "https://www.pcmcepu.com/2026/01/menggapai-lailatul-qadar-dengan-iman-dan-amal.html",
-        "https://www.pcmcepu.com/2026/01/at-tajdid-blora-terapkan-international.html",
-        "https://www.pcmcepu.com/2026/01/pelatihan-rukti-jenazah-pcm-cepu-bekali.html",
-        "https://www.pcmcepu.com/2023/03/taushiyah-perintah-berpuasa.html",
-        "https://www.pcmcepu.com/2025/03/tarawih-keliling-pcm-cepu-di-masjid-tk.html",
-        "https://www.pcmcepu.com/2025/12/guru-muhammadiyah-beragama-lain.html",
-        "https://www.pcmcepu.com/2026/09/3-koleksi-buku-baru-pustaka-digital-pcm-cepu.html",
-        "https://www.pcmcepu.com/2025/06/menyambut-muharram-dengan-semangat.html",
-        "https://www.pcmcepu.com/2026/01/kajian-ahad-pagi-masjid-al-hikmah-cepu_0232262396.html",
-        "https://www.pcmcepu.com/2025/12/pelatihan-manajemen-reputasi-digital.html",
-        "https://www.pcmcepu.com/2025/12/kajian-prm-pra-cepu-menyikapi.html"
-      ],
-      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427143/1_yvsljh.jpg",
-      "public_id": "1_yvsljh",
       "resource_type": "image",
       "status": "migrated"
     },
@@ -6847,6 +6681,66 @@
       "status": "migrated"
     },
     {
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKzNX9Rsb93-IOCufxAS0UGI4IgqIsn2VxG-cMM43NypH28GIR-xythdiM5MM3BzKUVzky50K-pn8V1RgXc79dN8uMyHnzNA6mWjMviuKCP-zQDDR6xRAER4MbNwIz9wUS6lqgJmn6pzd-sWW7FJQmtwvgWBSa6S10X4umBTYcREOkyzhWDVzqmoVhI_iY/w600-h337-p-k-no-nu/delegasi-pcm-cepu-crm-award-viii-umla-lamongan.jpeg",
+      "kind": "image",
+      "category": "kultum",
+      "pages": [
+        "https://www.pcmcepu.com/2026/12/keteladanan-kaum-muda-pcm-cepu-tembus-crm-award-viii-umla.html"
+      ],
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1796639430/delegasi-pcm-cepu-crm-award-viii-umla-lamongan_rwihpi.jpg",
+      "public_id": "delegasi-pcm-cepu-crm-award-viii-umla-lamongan_rwihpi",
+      "resource_type": "image",
+      "status": "migrated"
+    },
+    {
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKzNX9Rsb93-IOCufxAS0UGI4IgqIsn2VxG-cMM43NypH28GIR-xythdiM5MM3BzKUVzky50K-pn8V1RgXc79dN8uMyHnzNA6mWjMviuKCP-zQDDR6xRAER4MbNwIz9wUS6lqgJmn6pzd-sWW7FJQmtwvgWBSa6S10X4umBTYcREOkyzhWDVzqmoVhI_iY/w90-h90-p-k-no-nu/delegasi-pcm-cepu-crm-award-viii-umla-lamongan.jpeg",
+      "kind": "image",
+      "category": "kultum",
+      "pages": [
+        "https://www.pcmcepu.com/2026/12/keteladanan-kaum-muda-pcm-cepu-tembus-crm-award-viii-umla.html",
+        "https://www.pcmcepu.com/2026/12/keteladanan-kaum-muda-pcm-cepu-tembus-crm-award-viii-umla.html"
+      ],
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1796639430/delegasi-pcm-cepu-crm-award-viii-umla-lamongan_g5g1tt.jpg",
+      "public_id": "delegasi-pcm-cepu-crm-award-viii-umla-lamongan_g5g1tt",
+      "resource_type": "image",
+      "status": "migrated"
+    },
+    {
+      "source": "https://pinterest.com/pin/create/button/?url=https://www.pcmcepu.com/2026/12/keteladanan-kaum-muda-pcm-cepu-tembus-crm-award-viii-umla.html&media=https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKzNX9Rsb93-IOCufxAS0UGI4IgqIsn2VxG-cMM43NypH28GIR-xythdiM5MM3BzKUVzky50K-pn8V1RgXc79dN8uMyHnzNA6mWjMviuKCP-zQDDR6xRAER4MbNwIz9wUS6lqgJmn6pzd-sWW7FJQmtwvgWBSa6S10X4umBTYcREOkyzhWDVzqmoVhI_iY/w1600/delegasi-pcm-cepu-crm-award-viii-umla-lamongan.jpeg",
+      "kind": "image",
+      "category": "kultum",
+      "pages": [
+        "https://www.pcmcepu.com/2026/12/keteladanan-kaum-muda-pcm-cepu-tembus-crm-award-viii-umla.html",
+        "https://www.pcmcepu.com/2026/12/keteladanan-kaum-muda-pcm-cepu-tembus-crm-award-viii-umla.html"
+      ],
+      "status": "fallback",
+      "error": "Cloudinary 404: {'error': {'message': 'Resource not found - Error in loading https://pinterest.com/pin/create/button/?url=https://www.pcmcepu.com/2026/12/keteladanan-kaum-muda-pcm-cepu-tembus-crm-award-viii-umla.html&media=https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKzNX9Rsb93-IOCufxAS0UGI4IgqIsn2VxG-cMM43NypH28GIR-xythdiM5MM3BzKUVzky50K-pn8V1RgXc79dN8uMyHnzNA6mWjMviuKCP-zQDDR6xRAER4MbNwIz9wUS6lqgJmn6pzd-sWW7FJQmtwvgWBSa6S10X4umBTYcREOkyzhWDVzqmoVhI_iY/w1600/delegasi-pcm-cepu-crm-award-viii-umla-lamongan.jpeg - HTML response'}}"
+    },
+    {
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKzNX9Rsb93-IOCufxAS0UGI4IgqIsn2VxG-cMM43NypH28GIR-xythdiM5MM3BzKUVzky50K-pn8V1RgXc79dN8uMyHnzNA6mWjMviuKCP-zQDDR6xRAER4MbNwIz9wUS6lqgJmn6pzd-sWW7FJQmtwvgWBSa6S10X4umBTYcREOkyzhWDVzqmoVhI_iY/s3060/delegasi-pcm-cepu-crm-award-viii-umla-lamongan.jpeg",
+      "kind": "image",
+      "category": "kultum",
+      "pages": [
+        "https://www.pcmcepu.com/2026/12/keteladanan-kaum-muda-pcm-cepu-tembus-crm-award-viii-umla.html"
+      ],
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1796639431/delegasi-pcm-cepu-crm-award-viii-umla-lamongan_abvkee.jpg",
+      "public_id": "delegasi-pcm-cepu-crm-award-viii-umla-lamongan_abvkee",
+      "resource_type": "image",
+      "status": "migrated"
+    },
+    {
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKzNX9Rsb93-IOCufxAS0UGI4IgqIsn2VxG-cMM43NypH28GIR-xythdiM5MM3BzKUVzky50K-pn8V1RgXc79dN8uMyHnzNA6mWjMviuKCP-zQDDR6xRAER4MbNwIz9wUS6lqgJmn6pzd-sWW7FJQmtwvgWBSa6S10X4umBTYcREOkyzhWDVzqmoVhI_iY/w400-h225/delegasi-pcm-cepu-crm-award-viii-umla-lamongan.jpeg",
+      "kind": "image",
+      "category": "kultum",
+      "pages": [
+        "https://www.pcmcepu.com/2026/12/keteladanan-kaum-muda-pcm-cepu-tembus-crm-award-viii-umla.html"
+      ],
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1796639432/delegasi-pcm-cepu-crm-award-viii-umla-lamongan_jlmr51.jpg",
+      "public_id": "delegasi-pcm-cepu-crm-award-viii-umla-lamongan_jlmr51",
+      "resource_type": "image",
+      "status": "migrated"
+    },
+    {
       "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjFI-_55TJ7rzw4PPigN7vDNFVVl3pzhx4eJHttJIKktofkc0AJQJL8sJ1KA8aJ10iWHWP0e5O6H5tPUALcwv9pr3VWb6fo5xx8z2WjfIKFp6mRdoqY7SsA1D_FjhhvfuDw4eg-9VBxrf_8aVfXHd0AQZppnf8c4qoODujK0Abgfh1qyqOCfhC_Ve-h1JSX/w600-h337-p-k-no-nu/upacara-hari-guru-nasional-2026-smk-muhammadiyah-2-cepu.jpeg",
       "kind": "image",
       "category": "kultum",
@@ -7797,66 +7691,6 @@
       "status": "migrated"
     },
     {
-      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgA2kB8IP0sLcLgPDPXWfsOPXrrUJ4pZ_NWTdcrEThdzDvENwKEMK4r00wcUdcpa4r3pFMZsl-lGMmgm2AFQlBjLXxD4skyBZ_mT-7Yi2H0G0_lPngd5Ju3n02qKcjFomFbmOp5pH8yWBn5T1oQVvuB9STGMDimI-kgickkpMrau1Fwrxckyx6G7sMI7vj/w600-h337-p-k-no-nu/sampul-buku-sistematika-shalat-ahmad-suharto-pcm-cepu.jpeg",
-      "kind": "image",
-      "category": "kultum",
-      "pages": [
-        "https://www.pcmcepu.com/2026/10/buku-sistematika-shalat-hibah-pcm-cepu-menjemput-manisnya-salat.html"
-      ],
-      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1796034839/sampul-buku-sistematika-shalat-ahmad-suharto-pcm-cepu_k2ngna.jpg",
-      "public_id": "sampul-buku-sistematika-shalat-ahmad-suharto-pcm-cepu_k2ngna",
-      "resource_type": "image",
-      "status": "migrated"
-    },
-    {
-      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgA2kB8IP0sLcLgPDPXWfsOPXrrUJ4pZ_NWTdcrEThdzDvENwKEMK4r00wcUdcpa4r3pFMZsl-lGMmgm2AFQlBjLXxD4skyBZ_mT-7Yi2H0G0_lPngd5Ju3n02qKcjFomFbmOp5pH8yWBn5T1oQVvuB9STGMDimI-kgickkpMrau1Fwrxckyx6G7sMI7vj/w90-h90-p-k-no-nu/sampul-buku-sistematika-shalat-ahmad-suharto-pcm-cepu.jpeg",
-      "kind": "image",
-      "category": "kultum",
-      "pages": [
-        "https://www.pcmcepu.com/2026/10/buku-sistematika-shalat-hibah-pcm-cepu-menjemput-manisnya-salat.html",
-        "https://www.pcmcepu.com/2026/10/buku-sistematika-shalat-hibah-pcm-cepu-menjemput-manisnya-salat.html"
-      ],
-      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1796034840/sampul-buku-sistematika-shalat-ahmad-suharto-pcm-cepu_zv4sfl.jpg",
-      "public_id": "sampul-buku-sistematika-shalat-ahmad-suharto-pcm-cepu_zv4sfl",
-      "resource_type": "image",
-      "status": "migrated"
-    },
-    {
-      "source": "https://pinterest.com/pin/create/button/?url=https://www.pcmcepu.com/2026/10/buku-sistematika-shalat-hibah-pcm-cepu-menjemput-manisnya-salat.html&media=https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgA2kB8IP0sLcLgPDPXWfsOPXrrUJ4pZ_NWTdcrEThdzDvENwKEMK4r00wcUdcpa4r3pFMZsl-lGMmgm2AFQlBjLXxD4skyBZ_mT-7Yi2H0G0_lPngd5Ju3n02qKcjFomFbmOp5pH8yWBn5T1oQVvuB9STGMDimI-kgickkpMrau1Fwrxckyx6G7sMI7vj/w1600/sampul-buku-sistematika-shalat-ahmad-suharto-pcm-cepu.jpeg",
-      "kind": "image",
-      "category": "kultum",
-      "pages": [
-        "https://www.pcmcepu.com/2026/10/buku-sistematika-shalat-hibah-pcm-cepu-menjemput-manisnya-salat.html",
-        "https://www.pcmcepu.com/2026/10/buku-sistematika-shalat-hibah-pcm-cepu-menjemput-manisnya-salat.html"
-      ],
-      "status": "fallback",
-      "error": "Cloudinary 404: {'error': {'message': 'Resource not found - Error in loading https://pinterest.com/pin/create/button/?url=https://www.pcmcepu.com/2026/10/buku-sistematika-shalat-hibah-pcm-cepu-menjemput-manisnya-salat.html&media=https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgA2kB8IP0sLcLgPDPXWfsOPXrrUJ4pZ_NWTdcrEThdzDvENwKEMK4r00wcUdcpa4r3pFMZsl-lGMmgm2AFQlBjLXxD4skyBZ_mT-7Yi2H0G0_lPngd5Ju3n02qKcjFomFbmOp5pH8yWBn5T1oQVvuB9STGMDimI-kgickkpMrau1Fwrxckyx6G7sMI7vj/w1600/sampul-buku-sistematika-shalat-ahmad-suharto-pcm-cepu.jpeg - HTML response'}}"
-    },
-    {
-      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgA2kB8IP0sLcLgPDPXWfsOPXrrUJ4pZ_NWTdcrEThdzDvENwKEMK4r00wcUdcpa4r3pFMZsl-lGMmgm2AFQlBjLXxD4skyBZ_mT-7Yi2H0G0_lPngd5Ju3n02qKcjFomFbmOp5pH8yWBn5T1oQVvuB9STGMDimI-kgickkpMrau1Fwrxckyx6G7sMI7vj/s1600/sampul-buku-sistematika-shalat-ahmad-suharto-pcm-cepu.jpeg",
-      "kind": "image",
-      "category": "kultum",
-      "pages": [
-        "https://www.pcmcepu.com/2026/10/buku-sistematika-shalat-hibah-pcm-cepu-menjemput-manisnya-salat.html"
-      ],
-      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1796034840/sampul-buku-sistematika-shalat-ahmad-suharto-pcm-cepu_ga5pec.jpg",
-      "public_id": "sampul-buku-sistematika-shalat-ahmad-suharto-pcm-cepu_ga5pec",
-      "resource_type": "image",
-      "status": "migrated"
-    },
-    {
-      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgA2kB8IP0sLcLgPDPXWfsOPXrrUJ4pZ_NWTdcrEThdzDvENwKEMK4r00wcUdcpa4r3pFMZsl-lGMmgm2AFQlBjLXxD4skyBZ_mT-7Yi2H0G0_lPngd5Ju3n02qKcjFomFbmOp5pH8yWBn5T1oQVvuB9STGMDimI-kgickkpMrau1Fwrxckyx6G7sMI7vj/w400-h225/sampul-buku-sistematika-shalat-ahmad-suharto-pcm-cepu.jpeg",
-      "kind": "image",
-      "category": "kultum",
-      "pages": [
-        "https://www.pcmcepu.com/2026/10/buku-sistematika-shalat-hibah-pcm-cepu-menjemput-manisnya-salat.html"
-      ],
-      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1796034841/sampul-buku-sistematika-shalat-ahmad-suharto-pcm-cepu_q0fiab.jpg",
-      "public_id": "sampul-buku-sistematika-shalat-ahmad-suharto-pcm-cepu_q0fiab",
-      "resource_type": "image",
-      "status": "migrated"
-    },
-    {
       "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhFl3_wNp-1JNhaHU_PA7Ep2ZXOkXH65fCot2u3xKCNvcJhJ4PJeWzfJO8Zf5CycHB0Rc20CftzAwKpOcE_SV7WAa2qJ-pQgt2LBnGXRdLziXwZcTwj0Z2Nqh-ZIfcw8QgoqOtb-EZpfSVXyeB2ezoLYDoyPfceRj1Pto993lTzusOqmi_ysEecfmKqm8g/w600-h337-p-k-no-nu/sm.png",
       "kind": "image",
       "category": "kultum",
@@ -8315,224 +8149,6 @@
       ],
       "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427278/scc_202_vc33zk.jpg",
       "public_id": "scc_202_vc33zk",
-      "resource_type": "image",
-      "status": "migrated"
-    },
-    {
-      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzlB42Ez5CgjUdIiNobR6of2WBSTHTHBboWt1k9WmvGtmnjwvQE42hChAOR38XDf93-kZ6iNAXzjmUaQRTHV2T-mRFQHBE5KVofKZE_-zgpJFs9IvuWL1-vc-LScPhSsSAd350jiQsRlbKL50Ci__zkjS5CVrT9ShuNZDb4OWRysxSSORhwyhPOosx3q4/w600-h337-p-k-no-nu/1.jpg",
-      "kind": "image",
-      "category": "kultum",
-      "pages": [
-        "https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html"
-      ],
-      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427279/1_qrtfil.jpg",
-      "public_id": "1_qrtfil",
-      "resource_type": "image",
-      "status": "migrated"
-    },
-    {
-      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzlB42Ez5CgjUdIiNobR6of2WBSTHTHBboWt1k9WmvGtmnjwvQE42hChAOR38XDf93-kZ6iNAXzjmUaQRTHV2T-mRFQHBE5KVofKZE_-zgpJFs9IvuWL1-vc-LScPhSsSAd350jiQsRlbKL50Ci__zkjS5CVrT9ShuNZDb4OWRysxSSORhwyhPOosx3q4/w90-h90-p-k-no-nu/1.jpg",
-      "kind": "image",
-      "category": "kultum",
-      "pages": [
-        "https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html",
-        "https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html"
-      ],
-      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427279/1_j6qvqo.jpg",
-      "public_id": "1_j6qvqo",
-      "resource_type": "image",
-      "status": "migrated"
-    },
-    {
-      "source": "https://pinterest.com/pin/create/button/?url=https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html&media=https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzlB42Ez5CgjUdIiNobR6of2WBSTHTHBboWt1k9WmvGtmnjwvQE42hChAOR38XDf93-kZ6iNAXzjmUaQRTHV2T-mRFQHBE5KVofKZE_-zgpJFs9IvuWL1-vc-LScPhSsSAd350jiQsRlbKL50Ci__zkjS5CVrT9ShuNZDb4OWRysxSSORhwyhPOosx3q4/w1600/1.jpg",
-      "kind": "image",
-      "category": "kultum",
-      "pages": [
-        "https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html",
-        "https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html"
-      ],
-      "status": "fallback",
-      "error": "Cloudinary 404: {'error': {'message': 'Resource not found - Error in loading https://pinterest.com/pin/create/button/?url=https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html&media=https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzlB42Ez5CgjUdIiNobR6of2WBSTHTHBboWt1k9WmvGtmnjwvQE42hChAOR38XDf93-kZ6iNAXzjmUaQRTHV2T-mRFQHBE5KVofKZE_-zgpJFs9IvuWL1-vc-LScPhSsSAd350jiQsRlbKL50Ci__zkjS5CVrT9ShuNZDb4OWRysxSSORhwyhPOosx3q4/w1600/1.jpg - HTML response'}}"
-    },
-    {
-      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzlB42Ez5CgjUdIiNobR6of2WBSTHTHBboWt1k9WmvGtmnjwvQE42hChAOR38XDf93-kZ6iNAXzjmUaQRTHV2T-mRFQHBE5KVofKZE_-zgpJFs9IvuWL1-vc-LScPhSsSAd350jiQsRlbKL50Ci__zkjS5CVrT9ShuNZDb4OWRysxSSORhwyhPOosx3q4/s396/1.jpg",
-      "kind": "image",
-      "category": "kultum",
-      "pages": [
-        "https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html"
-      ],
-      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427280/1_mzg9q7.jpg",
-      "public_id": "1_mzg9q7",
-      "resource_type": "image",
-      "status": "migrated"
-    },
-    {
-      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzlB42Ez5CgjUdIiNobR6of2WBSTHTHBboWt1k9WmvGtmnjwvQE42hChAOR38XDf93-kZ6iNAXzjmUaQRTHV2T-mRFQHBE5KVofKZE_-zgpJFs9IvuWL1-vc-LScPhSsSAd350jiQsRlbKL50Ci__zkjS5CVrT9ShuNZDb4OWRysxSSORhwyhPOosx3q4/s320/1.jpg",
-      "kind": "image",
-      "category": "kultum",
-      "pages": [
-        "https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html"
-      ],
-      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427281/1_pwoyii.jpg",
-      "public_id": "1_pwoyii",
-      "resource_type": "image",
-      "status": "migrated"
-    },
-    {
-      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfFTvQW6a5cxGLG-kiA_yhWkGJE2Ql6VfYH6OMgVC-SuRQX4zwyF75J7nVYLT9aeuU7-IOhWzbqtoyiClEDiXaJrXMl2nZEODdK0sMUEo_Ab4ad2Ac1YvyfTxw84TUfyDVPPkEuy7Ik4f10lXxiiuI7hJk6pxrEyNxwZz-a4q8NVFStGdrJ5pbuXUAQzo/s396/1.jpg",
-      "kind": "image",
-      "category": "kultum",
-      "pages": [
-        "https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html"
-      ],
-      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427282/1_t26jlo.jpg",
-      "public_id": "1_t26jlo",
-      "resource_type": "image",
-      "status": "migrated"
-    },
-    {
-      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjL8RcqdMIInl8AQs2jaFjLJE5nlArLFxEXxtDFlu0zigiKCdSETegZBALXKsmnqOGQetQPRk2aph5hrl5QT6Lv3M10XwR7UMZNTH-RfX6S-KxvBTtd_odw7yKYjrfbHSDC9Yn8kr87tdslOT7LbKvxT4ag3CepOXtXGzEIM49QxfzrocEzS_H6CkQsCJ0/s393/2.jpeg",
-      "kind": "image",
-      "category": "kultum",
-      "pages": [
-        "https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html"
-      ],
-      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427283/2_yszciq.jpg",
-      "public_id": "2_yszciq",
-      "resource_type": "image",
-      "status": "migrated"
-    },
-    {
-      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjf9vA7b__fmq-Iiwahy2qFmNDhr7XCIUP70qaRECsiT3NSj8MFdPIi1qDqfHTsncsF5GRYZGvJb8oklZ9x4zb3KZbERJwEaAHCRCM2_lHo-3_kp-o71iGL9c1hFfKHYajvEq9Vvyc16Nu1_kZfRLKMymXaAYMfjeUAtw7j-x9gvdsqZR-Jw3BjlUyL-6k/s394/5.jpeg",
-      "kind": "image",
-      "category": "kultum",
-      "pages": [
-        "https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html",
-        "https://www.pcmcepu.com/2025/05/dr-hari-kurniawan-sp-og.html",
-        "https://www.pcmcepu.com/2025/05/dr-hari-kurniawan-sp-og.html"
-      ],
-      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427283/5_vfuukq.jpg",
-      "public_id": "5_vfuukq",
-      "resource_type": "image",
-      "status": "migrated"
-    },
-    {
-      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiv2LLAUvHbWb-m06d9EMOQa1P5HZSo3RNb71UKBvU04JpxYSdePMpls6PUYtmDNFHkeS0-i3cK7hYO_92bFmMWt6mgRPvpkqNSrHkun92_dPTuo1ionP9d4rM210fls6Z-4VEwuXw98VGs1_Psr3zjmLsT3r9wZFpyzXYaVrfSdkgYBoxAv0EqbUq3pl0/s393/3.jpeg",
-      "kind": "image",
-      "category": "kultum",
-      "pages": [
-        "https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html",
-        "https://www.pcmcepu.com/2025/05/suharto-st.html",
-        "https://www.pcmcepu.com/2025/05/suharto-st.html"
-      ],
-      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427284/3_ub0hiw.jpg",
-      "public_id": "3_ub0hiw",
-      "resource_type": "image",
-      "status": "migrated"
-    },
-    {
-      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiWJNIDbcqAVgJyHOflpj0J5-zXUkWjraSZB-tQ-5WiW0X2efDMsL5-JhssqX8UiYArg7bgcHgtVggBv2YGI5rQiVjraQgKSngawrX9KJCcsK6enF3MqNTUHlzfAuFA3KextaQNtsHY3kw3z1_LkqXwXwtlouitCVrzmwUR9fol0r83HDmPMdlflT9a9w8/s398/4.jpg",
-      "kind": "image",
-      "category": "kultum",
-      "pages": [
-        "https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html",
-        "https://www.pcmcepu.com/2025/05/sampan-skom-mm.html",
-        "https://www.pcmcepu.com/2025/05/sampan-skom-mm.html"
-      ],
-      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427285/4_zpxzrc.jpg",
-      "public_id": "4_zpxzrc",
-      "resource_type": "image",
-      "status": "migrated"
-    },
-    {
-      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRp4D0ONdGKuaVz6knVOY5AN9JJs2oAaqp5jGAUFlY_IZTXIDFeAFFzpIMUAQnM7RMDTCnYy0P9I6NA8CBcmtr9IdqFp4TOYBsiJ3sqSICMzGVySWz9m1xJU5W5YNdU9ROJK3lZCXHhUA2RUclj0voQ9zDGDjVABPEDUcOYjM2E-B_a-gFXmZTZiahz0A/s397/6.jpeg",
-      "kind": "image",
-      "category": "kultum",
-      "pages": [
-        "https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html"
-      ],
-      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427286/6_kzdafy.jpg",
-      "public_id": "6_kzdafy",
-      "resource_type": "image",
-      "status": "migrated"
-    },
-    {
-      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpFsSyv2V-dCZ9-jqblKJ4Kh6IMwMhH02GXWpbCk9PgfMexRAI-WPygbL9THVGIRdZCDMwckiC8ngy79z2hCc0Ws-KYoTfJmAs0mIeuiRXtgqHO1vk9aYcpGZjQkd6bHeWewHI0L6NOCprDxjOIRDmbTAmbLK5wgWG07b2qvaEOg62EJMinpPkBbVIawI/s371/7.jpeg",
-      "kind": "image",
-      "category": "kultum",
-      "pages": [
-        "https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html",
-        "https://www.pcmcepu.com/2025/05/ahmad-furqony-sag-mpdi.html",
-        "https://www.pcmcepu.com/2025/05/ahmad-furqony-sag-mpdi.html"
-      ],
-      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427287/7_ch7ui7.jpg",
-      "public_id": "7_ch7ui7",
-      "resource_type": "image",
-      "status": "migrated"
-    },
-    {
-      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheYaMc4pCXRrH6SYoTOp3rRGG6lxxXRNob8-ctCTHlCh1FjWqyYepp971R2Dys4AgXLFsEfc_3M8n-lpE-vtTZg8i1AOa2uYOU01jFGxiTgZ-MRuIJblG-MGXO0kwqra8vqISxiys66tCMObcuSV21UEpSVai0I10XYuT1smE5AWt2WAXw5QwYBYc8OrM/s386/8.jpeg",
-      "kind": "image",
-      "category": "kultum",
-      "pages": [
-        "https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html",
-        "https://www.pcmcepu.com/2025/05/nur-sahlul-mubarok-shi.html",
-        "https://www.pcmcepu.com/2025/05/nur-sahlul-mubarok-shi.html"
-      ],
-      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427287/8_yfxmhw.jpg",
-      "public_id": "8_yfxmhw",
-      "resource_type": "image",
-      "status": "migrated"
-    },
-    {
-      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUeaPri4hYaqC9T5vFu1qlEw40Pdvy41DBGg2_DNSVek7Ohk1VT2gyr7W3JiEO2CQj9ZOxHyVvXdElS7IRzFYq7BKjAuEUbrVRNH_Vuye-LVpUvTgZarbUQLpZW51qWGEc6Vo9wnibAIERAiy77aiaY2iI3eWsWdGoQ3WefANwIRV1QT6gnLO4EajXG4E/s392/9.jpeg",
-      "kind": "image",
-      "category": "kultum",
-      "pages": [
-        "https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html",
-        "https://www.pcmcepu.com/2025/05/drs-budi-prasetyo.html",
-        "https://www.pcmcepu.com/2025/05/drs-budi-prasetyo.html"
-      ],
-      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427288/9_jknygx.jpg",
-      "public_id": "9_jknygx",
-      "resource_type": "image",
-      "status": "migrated"
-    },
-    {
-      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDwuL17tVwC-c8Levz5nPgrJf5Sx_kXXX1V9plhyn9gIJD2S0Ths4wor2ImUEYHNwMLoJQUnDxehEZ_brX_OIf-kIZEvZYDVKprpBNOcicp6_OchXl2pVp_wWP_CUxXf15cvGusdGh2eT8hBLLtr2QMfwJDdm2agWZhe9m5rjjWAvDjT_tz3KETC-Pwfk/s389/10.jpeg",
-      "kind": "image",
-      "category": "kultum",
-      "pages": [
-        "https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html"
-      ],
-      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427289/10_wwmgkr.jpg",
-      "public_id": "10_wwmgkr",
-      "resource_type": "image",
-      "status": "migrated"
-    },
-    {
-      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgd280dn4LDA3HA_BH7ncLCSRnhMrCfQ5V7CkOYki_XhXA4Ih6HWfxXtMTl5i5-son3nmQ8YlR6GIxxCERq3ITIpSZDm8rtgQ6Pokf31qgC5EjElV1SMCj9HfPmuOGk2mImutKEz2PmGMaO7WaJiU14VFzbNy8c5-n8pxn8cQ7VZO-uq1VBHOv_fsLDv5s/s394/11.jpeg",
-      "kind": "image",
-      "category": "kultum",
-      "pages": [
-        "https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html"
-      ],
-      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427290/11_vzxyus.jpg",
-      "public_id": "11_vzxyus",
-      "resource_type": "image",
-      "status": "migrated"
-    },
-    {
-      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGMUohnHps04WCypTlgsVcT2I6pyF9MITCFZ-_vgIiyCFx_8ta272KAtHnavar-qwdRHgNK1D38fbbxE7c3TbGaCE5SJkdAYtfy127YS2kDQICSSZH3nm6Ugagp95b_598o0j969e73Gy-1hCuQbl3oO6m5NTLmvSpTU0-XytXCzgwzCPnY7TnslOlvl8/s394/12.jpg",
-      "kind": "image",
-      "category": "kultum",
-      "pages": [
-        "https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html",
-        "https://www.pcmcepu.com/2025/05/drs-h-mariya-mpd.html",
-        "https://www.pcmcepu.com/2025/05/drs-h-mariya-mpd.html"
-      ],
-      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427291/12_vlbptw.jpg",
-      "public_id": "12_vlbptw",
       "resource_type": "image",
       "status": "migrated"
     },
@@ -9287,6 +8903,30 @@
       "status": "migrated"
     },
     {
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEix_wxKih2i_o_NqHveGpbjIZFQSA2p836Z2oMKAfutBaj6slmZh7tt9nYsPCM4IZ93BqEVV9gqyRaNBJe8hxm3ZgFM447XqKu05gcR57tEHyv8JeFH_PNQJZL_WzFE3kBuFDafMCrQRC_aTMGC_fmcnfm3P-QyDlhfo6ZKm48-ajwfHU3OG0IOswVSIV-U/w400-h225-p-k-no-nu/WhatsApp%20Image%202026-07-09%20at%2019.46.00.jpeg",
+      "kind": "image",
+      "category": "kultum",
+      "pages": [
+        "https://www.pcmcepu.com/search/label/MEBP?&max-results=6"
+      ],
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1796639441/WhatsApp_20Image_202026-07-09_20at_2019.46.00_avaeby.jpg",
+      "public_id": "WhatsApp_20Image_202026-07-09_20at_2019.46.00_avaeby",
+      "resource_type": "image",
+      "status": "migrated"
+    },
+    {
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmwFs8FP4Q6UoyaT-t84NWFmfDyK1orYRl8eEk38EpppProtQKOj9eMREja7NWHYQ4VVIm2hfGIRsD0DcY9xRXhUUnbbIOHrtbZa9_jfpF_MAoem48IAbhVXx0dmN0D5dYZBJo-YKczxTDMSlARkUva5xb7NW2x8P18j_AYv0lE8lH2p7Cv1k9mfE6ETWT/w400-h225-p-k-no-nu/WhatsApp%20Image%202026-07-09%20at%2019.46.02.jpeg",
+      "kind": "image",
+      "category": "kultum",
+      "pages": [
+        "https://www.pcmcepu.com/search/label/MEBP?&max-results=6"
+      ],
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1796639442/WhatsApp_20Image_202026-07-09_20at_2019.46.02_o18pbw.jpg",
+      "public_id": "WhatsApp_20Image_202026-07-09_20at_2019.46.02_o18pbw",
+      "resource_type": "image",
+      "status": "migrated"
+    },
+    {
       "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjLKZZSWb_vMlR5zj72Q4ZT2KdfOJZ__cIlvSw7xTArvDqaHrPyLKtX5oRfFqrvSCZ9FAl0_zNTSFJAwc909VT_JEFUgsMI3D_cBWaGnHgv_5O1AtoShRpWIvHS3VTIeJ5ayunhXhiAldAjV2Fgny9yVJhtZc3ML5oG6xAVcLih2TQ-Qu7zs9CW0VKZav4/w600-h337-p-k-no-nu/WhatsApp%20Image%202026-06-12%20at%2020.49.10.jpeg",
       "kind": "image",
       "category": "kultum",
@@ -9419,187 +9059,520 @@
       "status": "migrated"
     },
     {
-      "source": "https://blogger.googleusercontent.com/img/a/AVvXsEjzWKCdtT6lyXFZBPxeIZXoiP6eTJniVEi8QnaqdjuMf5MpYb_9DZIpayTU94g-9g6dcwNDtEqcFOVWLyBI1VtBCzikCNpOS7QysModdsZRjwkbiY-uZZooG0q_YuxlReIb2PXk9YNaBcokjPpL4M3d-FoHB0U-nTjgReR6HHuyxu7NvhPhjiUfNvsFxXQ=w600-h337-p-k-no-nu",
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgA2kB8IP0sLcLgPDPXWfsOPXrrUJ4pZ_NWTdcrEThdzDvENwKEMK4r00wcUdcpa4r3pFMZsl-lGMmgm2AFQlBjLXxD4skyBZ_mT-7Yi2H0G0_lPngd5Ju3n02qKcjFomFbmOp5pH8yWBn5T1oQVvuB9STGMDimI-kgickkpMrau1Fwrxckyx6G7sMI7vj/w400-h225-p-k-no-nu/sampul-buku-sistematika-shalat-ahmad-suharto-pcm-cepu.jpeg",
       "kind": "image",
       "category": "kultum",
       "pages": [
-        "https://www.pcmcepu.com/2025/03/kajian-dan-buka-puasa-bersama-di_20.html"
+        "https://www.pcmcepu.com/"
       ],
-      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427465/AVvXsEjzWKCdtT6lyXFZBPxeIZXoiP6eTJniVEi8QnaqdjuMf5MpYb_9DZIpayTU94g-9g6dcwNDtEqcFOVWLyBI1VtBCzikCNpOS7QysModdsZRjwkbiY-uZZooG0q_YuxlReIb2PXk9YNaBcokjPpL4M3d-FoHB0U-nTjgReR6HHuyxu7NvhPhjiUfNvsFxXQ_w600-h337-p-k-no-nu_exk532.jpg",
-      "public_id": "AVvXsEjzWKCdtT6lyXFZBPxeIZXoiP6eTJniVEi8QnaqdjuMf5MpYb_9DZIpayTU94g-9g6dcwNDtEqcFOVWLyBI1VtBCzikCNpOS7QysModdsZRjwkbiY-uZZooG0q_YuxlReIb2PXk9YNaBcokjPpL4M3d-FoHB0U-nTjgReR6HHuyxu7NvhPhjiUfNvsFxXQ_w600-h337-p-k-no-nu_exk532",
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427135/sampul-buku-sistematika-shalat-ahmad-suharto-pcm-cepu_jrp7vl.jpg",
+      "public_id": "sampul-buku-sistematika-shalat-ahmad-suharto-pcm-cepu_jrp7vl",
       "resource_type": "image",
       "status": "migrated"
     },
     {
-      "source": "https://blogger.googleusercontent.com/img/a/AVvXsEjzWKCdtT6lyXFZBPxeIZXoiP6eTJniVEi8QnaqdjuMf5MpYb_9DZIpayTU94g-9g6dcwNDtEqcFOVWLyBI1VtBCzikCNpOS7QysModdsZRjwkbiY-uZZooG0q_YuxlReIb2PXk9YNaBcokjPpL4M3d-FoHB0U-nTjgReR6HHuyxu7NvhPhjiUfNvsFxXQ=w90-h90-p-k-no-nu",
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBLcez1ZDSf4j5CNtpxlcKwM0jRhmpyVd_WO63BGFkBPTCjslklX0se0q7-1giIqaMWhC3X_N4oHdWBzzS6edbcz6znYg41dbJmxPMPjd_rGBisPs9536TndnKY0yI6ioxTjYAQOCTLqORzp1qbT95imb6oZ1wNhAeqU3DayJSrKPky-BgcLqwcdHQfa8G/w400-h225-p-k-no-nu/klinik-latifah-cepu-aisyiyah.jpeg",
       "kind": "image",
       "category": "kultum",
       "pages": [
-        "https://www.pcmcepu.com/2025/03/kajian-dan-buka-puasa-bersama-di_20.html",
-        "https://www.pcmcepu.com/2025/03/kajian-dan-buka-puasa-bersama-di_20.html"
+        "https://www.pcmcepu.com/search/label/Artikel"
       ],
-      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427465/AVvXsEjzWKCdtT6lyXFZBPxeIZXoiP6eTJniVEi8QnaqdjuMf5MpYb_9DZIpayTU94g-9g6dcwNDtEqcFOVWLyBI1VtBCzikCNpOS7QysModdsZRjwkbiY-uZZooG0q_YuxlReIb2PXk9YNaBcokjPpL4M3d-FoHB0U-nTjgReR6HHuyxu7NvhPhjiUfNvsFxXQ_w90-h90-p-k-no-nu_iwjvmk.jpg",
-      "public_id": "AVvXsEjzWKCdtT6lyXFZBPxeIZXoiP6eTJniVEi8QnaqdjuMf5MpYb_9DZIpayTU94g-9g6dcwNDtEqcFOVWLyBI1VtBCzikCNpOS7QysModdsZRjwkbiY-uZZooG0q_YuxlReIb2PXk9YNaBcokjPpL4M3d-FoHB0U-nTjgReR6HHuyxu7NvhPhjiUfNvsFxXQ_w90-h90-p-k-no-nu_iwjvmk",
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1796639443/klinik-latifah-cepu-aisyiyah_gqakdo.jpg",
+      "public_id": "klinik-latifah-cepu-aisyiyah_gqakdo",
       "resource_type": "image",
       "status": "migrated"
     },
     {
-      "source": "https://pinterest.com/pin/create/button/?url=https://www.pcmcepu.com/2025/03/kajian-dan-buka-puasa-bersama-di_20.html&media=https://blogger.googleusercontent.com/img/a/AVvXsEjzWKCdtT6lyXFZBPxeIZXoiP6eTJniVEi8QnaqdjuMf5MpYb_9DZIpayTU94g-9g6dcwNDtEqcFOVWLyBI1VtBCzikCNpOS7QysModdsZRjwkbiY-uZZooG0q_YuxlReIb2PXk9YNaBcokjPpL4M3d-FoHB0U-nTjgReR6HHuyxu7NvhPhjiUfNvsFxXQ=w1600",
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzlB42Ez5CgjUdIiNobR6of2WBSTHTHBboWt1k9WmvGtmnjwvQE42hChAOR38XDf93-kZ6iNAXzjmUaQRTHV2T-mRFQHBE5KVofKZE_-zgpJFs9IvuWL1-vc-LScPhSsSAd350jiQsRlbKL50Ci__zkjS5CVrT9ShuNZDb4OWRysxSSORhwyhPOosx3q4/w600-h337-p-k-no-nu/1.jpg",
       "kind": "image",
       "category": "kultum",
       "pages": [
-        "https://www.pcmcepu.com/2025/03/kajian-dan-buka-puasa-bersama-di_20.html",
-        "https://www.pcmcepu.com/2025/03/kajian-dan-buka-puasa-bersama-di_20.html"
+        "https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html"
+      ],
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427279/1_qrtfil.jpg",
+      "public_id": "1_qrtfil",
+      "resource_type": "image",
+      "status": "migrated"
+    },
+    {
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzlB42Ez5CgjUdIiNobR6of2WBSTHTHBboWt1k9WmvGtmnjwvQE42hChAOR38XDf93-kZ6iNAXzjmUaQRTHV2T-mRFQHBE5KVofKZE_-zgpJFs9IvuWL1-vc-LScPhSsSAd350jiQsRlbKL50Ci__zkjS5CVrT9ShuNZDb4OWRysxSSORhwyhPOosx3q4/w90-h90-p-k-no-nu/1.jpg",
+      "kind": "image",
+      "category": "kultum",
+      "pages": [
+        "https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html",
+        "https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html"
+      ],
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427279/1_j6qvqo.jpg",
+      "public_id": "1_j6qvqo",
+      "resource_type": "image",
+      "status": "migrated"
+    },
+    {
+      "source": "https://pinterest.com/pin/create/button/?url=https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html&media=https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzlB42Ez5CgjUdIiNobR6of2WBSTHTHBboWt1k9WmvGtmnjwvQE42hChAOR38XDf93-kZ6iNAXzjmUaQRTHV2T-mRFQHBE5KVofKZE_-zgpJFs9IvuWL1-vc-LScPhSsSAd350jiQsRlbKL50Ci__zkjS5CVrT9ShuNZDb4OWRysxSSORhwyhPOosx3q4/w1600/1.jpg",
+      "kind": "image",
+      "category": "kultum",
+      "pages": [
+        "https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html",
+        "https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html"
       ],
       "status": "fallback",
-      "error": "Cloudinary 404: {'error': {'message': 'Resource not found - Error in loading https://pinterest.com/pin/create/button/?url=https://www.pcmcepu.com/2025/03/kajian-dan-buka-puasa-bersama-di_20.html&media=https://blogger.googleusercontent.com/img/a/AVvXsEjzWKCdtT6lyXFZBPxeIZXoiP6eTJniVEi8QnaqdjuMf5MpYb_9DZIpayTU94g-9g6dcwNDtEqcFOVWLyBI1VtBCzikCNpOS7QysModdsZRjwkbiY-uZZooG0q_YuxlReIb2PXk9YNaBcokjPpL4M3d-FoHB0U-nTjgReR6HHuyxu7NvhPhjiUfNvsFxXQ=w1600 - HTML response'}}"
+      "error": "Cloudinary 404: {'error': {'message': 'Resource not found - Error in loading https://pinterest.com/pin/create/button/?url=https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html&media=https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzlB42Ez5CgjUdIiNobR6of2WBSTHTHBboWt1k9WmvGtmnjwvQE42hChAOR38XDf93-kZ6iNAXzjmUaQRTHV2T-mRFQHBE5KVofKZE_-zgpJFs9IvuWL1-vc-LScPhSsSAd350jiQsRlbKL50Ci__zkjS5CVrT9ShuNZDb4OWRysxSSORhwyhPOosx3q4/w1600/1.jpg - HTML response'}}"
     },
     {
-      "source": "https://blogger.googleusercontent.com/img/a/AVvXsEjzWKCdtT6lyXFZBPxeIZXoiP6eTJniVEi8QnaqdjuMf5MpYb_9DZIpayTU94g-9g6dcwNDtEqcFOVWLyBI1VtBCzikCNpOS7QysModdsZRjwkbiY-uZZooG0q_YuxlReIb2PXk9YNaBcokjPpL4M3d-FoHB0U-nTjgReR6HHuyxu7NvhPhjiUfNvsFxXQ",
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzlB42Ez5CgjUdIiNobR6of2WBSTHTHBboWt1k9WmvGtmnjwvQE42hChAOR38XDf93-kZ6iNAXzjmUaQRTHV2T-mRFQHBE5KVofKZE_-zgpJFs9IvuWL1-vc-LScPhSsSAd350jiQsRlbKL50Ci__zkjS5CVrT9ShuNZDb4OWRysxSSORhwyhPOosx3q4/s396/1.jpg",
       "kind": "image",
       "category": "kultum",
       "pages": [
-        "https://www.pcmcepu.com/2025/03/kajian-dan-buka-puasa-bersama-di_20.html",
-        "https://www.pcmcepu.com/2025/03/kajian-dan-buka-puasa-bersama-di_20.html"
+        "https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html"
       ],
-      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427466/AVvXsEjzWKCdtT6lyXFZBPxeIZXoiP6eTJniVEi8QnaqdjuMf5MpYb_9DZIpayTU94g-9g6dcwNDtEqcFOVWLyBI1VtBCzikCNpOS7QysModdsZRjwkbiY-uZZooG0q_YuxlReIb2PXk9YNaBcokjPpL4M3d-FoHB0U-nTjgReR6HHuyxu7NvhPhjiUfNvsFxXQ_bqabg4.jpg",
-      "public_id": "AVvXsEjzWKCdtT6lyXFZBPxeIZXoiP6eTJniVEi8QnaqdjuMf5MpYb_9DZIpayTU94g-9g6dcwNDtEqcFOVWLyBI1VtBCzikCNpOS7QysModdsZRjwkbiY-uZZooG0q_YuxlReIb2PXk9YNaBcokjPpL4M3d-FoHB0U-nTjgReR6HHuyxu7NvhPhjiUfNvsFxXQ_bqabg4",
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427280/1_mzg9q7.jpg",
+      "public_id": "1_mzg9q7",
       "resource_type": "image",
       "status": "migrated"
     },
     {
-      "source": "https://blogger.googleusercontent.com/img/a/AVvXsEiLwH7_zw38-vxU8oKxgNSWXPfojo1sczwpLtvu7c6MLCsPCPVbjL2K_n3Ysj7d7sXtfMcyyWNxFJJkpMUXAj4gri9wJioHjrjrSRLm7nKv2nZaFkZlaH76SkzLGOohgGZEMjn51eJiRnmFcSjCbJ0tfkXUWfxkPWF3j9GIwL3pF7cIIbo-aaimzlSgt4A",
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzlB42Ez5CgjUdIiNobR6of2WBSTHTHBboWt1k9WmvGtmnjwvQE42hChAOR38XDf93-kZ6iNAXzjmUaQRTHV2T-mRFQHBE5KVofKZE_-zgpJFs9IvuWL1-vc-LScPhSsSAd350jiQsRlbKL50Ci__zkjS5CVrT9ShuNZDb4OWRysxSSORhwyhPOosx3q4/s320/1.jpg",
       "kind": "image",
       "category": "kultum",
       "pages": [
-        "https://www.pcmcepu.com/2025/03/kajian-dan-buka-puasa-bersama-di_20.html",
-        "https://www.pcmcepu.com/2025/03/kajian-dan-buka-puasa-bersama-di_20.html"
+        "https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html"
       ],
-      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427468/AVvXsEiLwH7_zw38-vxU8oKxgNSWXPfojo1sczwpLtvu7c6MLCsPCPVbjL2K_n3Ysj7d7sXtfMcyyWNxFJJkpMUXAj4gri9wJioHjrjrSRLm7nKv2nZaFkZlaH76SkzLGOohgGZEMjn51eJiRnmFcSjCbJ0tfkXUWfxkPWF3j9GIwL3pF7cIIbo-aaimzlSgt4A_yb7kat.jpg",
-      "public_id": "AVvXsEiLwH7_zw38-vxU8oKxgNSWXPfojo1sczwpLtvu7c6MLCsPCPVbjL2K_n3Ysj7d7sXtfMcyyWNxFJJkpMUXAj4gri9wJioHjrjrSRLm7nKv2nZaFkZlaH76SkzLGOohgGZEMjn51eJiRnmFcSjCbJ0tfkXUWfxkPWF3j9GIwL3pF7cIIbo-aaimzlSgt4A_yb7kat",
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427281/1_pwoyii.jpg",
+      "public_id": "1_pwoyii",
       "resource_type": "image",
       "status": "migrated"
     },
     {
-      "source": "https://blogger.googleusercontent.com/img/a/AVvXsEgkh3tqNB7NcaNp8P_Sh_8eMfY7zXaFbIN_2k6jZVi1kkTbIuVyDRyr9Fd-l7HWDzuvDh0Q5KYoCS_pPXumFEq0Mir9xe_L4-47S8k9QiXfV_iYGHVCXpq3msZXzWY0t00IhaqvxsoVeqEh3gcQBnPlH_BGunRfBvcI8Y4QlF1IEPDqBwUwjT3OAoSoqJQ",
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfFTvQW6a5cxGLG-kiA_yhWkGJE2Ql6VfYH6OMgVC-SuRQX4zwyF75J7nVYLT9aeuU7-IOhWzbqtoyiClEDiXaJrXMl2nZEODdK0sMUEo_Ab4ad2Ac1YvyfTxw84TUfyDVPPkEuy7Ik4f10lXxiiuI7hJk6pxrEyNxwZz-a4q8NVFStGdrJ5pbuXUAQzo/s396/1.jpg",
       "kind": "image",
       "category": "kultum",
       "pages": [
-        "https://www.pcmcepu.com/2025/03/kajian-dan-buka-puasa-bersama-di_20.html",
-        "https://www.pcmcepu.com/2025/03/kajian-dan-buka-puasa-bersama-di_20.html"
+        "https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html"
       ],
-      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427469/AVvXsEgkh3tqNB7NcaNp8P_Sh_8eMfY7zXaFbIN_2k6jZVi1kkTbIuVyDRyr9Fd-l7HWDzuvDh0Q5KYoCS_pPXumFEq0Mir9xe_L4-47S8k9QiXfV_iYGHVCXpq3msZXzWY0t00IhaqvxsoVeqEh3gcQBnPlH_BGunRfBvcI8Y4QlF1IEPDqBwUwjT3OAoSoqJQ_khpboy.jpg",
-      "public_id": "AVvXsEgkh3tqNB7NcaNp8P_Sh_8eMfY7zXaFbIN_2k6jZVi1kkTbIuVyDRyr9Fd-l7HWDzuvDh0Q5KYoCS_pPXumFEq0Mir9xe_L4-47S8k9QiXfV_iYGHVCXpq3msZXzWY0t00IhaqvxsoVeqEh3gcQBnPlH_BGunRfBvcI8Y4QlF1IEPDqBwUwjT3OAoSoqJQ_khpboy",
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427282/1_t26jlo.jpg",
+      "public_id": "1_t26jlo",
       "resource_type": "image",
       "status": "migrated"
     },
     {
-      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgl5YYD8GztpMTcXKNfVY6GPFM_s5SbThwEy3MkKEBY34b8nzeJXzVvsrJoImSnH3oiuf6mbODa4T0ngODbNcSNV9ZNwz19aaSJ5-yO09n5UBVO-X0kffb17-41q7_nrLC_7KlzKP7dp0mRgS1CXY7nCtVPVxdb9awZ0Y7Wol1N-UI39jhUZYvEG5oBFI06/w600-h337-p-k-no-nu/ilustrasi-estafet-kaderisasi-muhammadiyah-cepu-mbah-topo-editorial-sketch.jpg",
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjL8RcqdMIInl8AQs2jaFjLJE5nlArLFxEXxtDFlu0zigiKCdSETegZBALXKsmnqOGQetQPRk2aph5hrl5QT6Lv3M10XwR7UMZNTH-RfX6S-KxvBTtd_odw7yKYjrfbHSDC9Yn8kr87tdslOT7LbKvxT4ag3CepOXtXGzEIM49QxfzrocEzS_H6CkQsCJ0/s393/2.jpeg",
       "kind": "image",
       "category": "kultum",
       "pages": [
-        "https://www.pcmcepu.com/2026/07/siasat-mbah-topo-kaderisasi-muhammadiyah-cepu.html"
+        "https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html"
       ],
-      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1796034862/ilustrasi-estafet-kaderisasi-muhammadiyah-cepu-mbah-topo-editorial-sketch_tag8ha.jpg",
-      "public_id": "ilustrasi-estafet-kaderisasi-muhammadiyah-cepu-mbah-topo-editorial-sketch_tag8ha",
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427283/2_yszciq.jpg",
+      "public_id": "2_yszciq",
       "resource_type": "image",
       "status": "migrated"
     },
     {
-      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgl5YYD8GztpMTcXKNfVY6GPFM_s5SbThwEy3MkKEBY34b8nzeJXzVvsrJoImSnH3oiuf6mbODa4T0ngODbNcSNV9ZNwz19aaSJ5-yO09n5UBVO-X0kffb17-41q7_nrLC_7KlzKP7dp0mRgS1CXY7nCtVPVxdb9awZ0Y7Wol1N-UI39jhUZYvEG5oBFI06/w90-h90-p-k-no-nu/ilustrasi-estafet-kaderisasi-muhammadiyah-cepu-mbah-topo-editorial-sketch.jpg",
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjf9vA7b__fmq-Iiwahy2qFmNDhr7XCIUP70qaRECsiT3NSj8MFdPIi1qDqfHTsncsF5GRYZGvJb8oklZ9x4zb3KZbERJwEaAHCRCM2_lHo-3_kp-o71iGL9c1hFfKHYajvEq9Vvyc16Nu1_kZfRLKMymXaAYMfjeUAtw7j-x9gvdsqZR-Jw3BjlUyL-6k/s394/5.jpeg",
       "kind": "image",
       "category": "kultum",
       "pages": [
-        "https://www.pcmcepu.com/2026/07/siasat-mbah-topo-kaderisasi-muhammadiyah-cepu.html",
-        "https://www.pcmcepu.com/2026/07/siasat-mbah-topo-kaderisasi-muhammadiyah-cepu.html"
+        "https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html",
+        "https://www.pcmcepu.com/2025/05/dr-hari-kurniawan-sp-og.html",
+        "https://www.pcmcepu.com/2025/05/dr-hari-kurniawan-sp-og.html"
       ],
-      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1796034862/ilustrasi-estafet-kaderisasi-muhammadiyah-cepu-mbah-topo-editorial-sketch_ap7fth.jpg",
-      "public_id": "ilustrasi-estafet-kaderisasi-muhammadiyah-cepu-mbah-topo-editorial-sketch_ap7fth",
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427283/5_vfuukq.jpg",
+      "public_id": "5_vfuukq",
       "resource_type": "image",
       "status": "migrated"
     },
     {
-      "source": "https://pinterest.com/pin/create/button/?url=https://www.pcmcepu.com/2026/07/siasat-mbah-topo-kaderisasi-muhammadiyah-cepu.html&media=https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgl5YYD8GztpMTcXKNfVY6GPFM_s5SbThwEy3MkKEBY34b8nzeJXzVvsrJoImSnH3oiuf6mbODa4T0ngODbNcSNV9ZNwz19aaSJ5-yO09n5UBVO-X0kffb17-41q7_nrLC_7KlzKP7dp0mRgS1CXY7nCtVPVxdb9awZ0Y7Wol1N-UI39jhUZYvEG5oBFI06/w1600/ilustrasi-estafet-kaderisasi-muhammadiyah-cepu-mbah-topo-editorial-sketch.jpg",
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiv2LLAUvHbWb-m06d9EMOQa1P5HZSo3RNb71UKBvU04JpxYSdePMpls6PUYtmDNFHkeS0-i3cK7hYO_92bFmMWt6mgRPvpkqNSrHkun92_dPTuo1ionP9d4rM210fls6Z-4VEwuXw98VGs1_Psr3zjmLsT3r9wZFpyzXYaVrfSdkgYBoxAv0EqbUq3pl0/s393/3.jpeg",
       "kind": "image",
       "category": "kultum",
       "pages": [
-        "https://www.pcmcepu.com/2026/07/siasat-mbah-topo-kaderisasi-muhammadiyah-cepu.html",
-        "https://www.pcmcepu.com/2026/07/siasat-mbah-topo-kaderisasi-muhammadiyah-cepu.html"
+        "https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html",
+        "https://www.pcmcepu.com/2025/05/suharto-st.html",
+        "https://www.pcmcepu.com/2025/05/suharto-st.html"
+      ],
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427284/3_ub0hiw.jpg",
+      "public_id": "3_ub0hiw",
+      "resource_type": "image",
+      "status": "migrated"
+    },
+    {
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiWJNIDbcqAVgJyHOflpj0J5-zXUkWjraSZB-tQ-5WiW0X2efDMsL5-JhssqX8UiYArg7bgcHgtVggBv2YGI5rQiVjraQgKSngawrX9KJCcsK6enF3MqNTUHlzfAuFA3KextaQNtsHY3kw3z1_LkqXwXwtlouitCVrzmwUR9fol0r83HDmPMdlflT9a9w8/s398/4.jpg",
+      "kind": "image",
+      "category": "kultum",
+      "pages": [
+        "https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html",
+        "https://www.pcmcepu.com/2025/05/sampan-skom-mm.html",
+        "https://www.pcmcepu.com/2025/05/sampan-skom-mm.html"
+      ],
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427285/4_zpxzrc.jpg",
+      "public_id": "4_zpxzrc",
+      "resource_type": "image",
+      "status": "migrated"
+    },
+    {
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRp4D0ONdGKuaVz6knVOY5AN9JJs2oAaqp5jGAUFlY_IZTXIDFeAFFzpIMUAQnM7RMDTCnYy0P9I6NA8CBcmtr9IdqFp4TOYBsiJ3sqSICMzGVySWz9m1xJU5W5YNdU9ROJK3lZCXHhUA2RUclj0voQ9zDGDjVABPEDUcOYjM2E-B_a-gFXmZTZiahz0A/s397/6.jpeg",
+      "kind": "image",
+      "category": "kultum",
+      "pages": [
+        "https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html"
+      ],
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427286/6_kzdafy.jpg",
+      "public_id": "6_kzdafy",
+      "resource_type": "image",
+      "status": "migrated"
+    },
+    {
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpFsSyv2V-dCZ9-jqblKJ4Kh6IMwMhH02GXWpbCk9PgfMexRAI-WPygbL9THVGIRdZCDMwckiC8ngy79z2hCc0Ws-KYoTfJmAs0mIeuiRXtgqHO1vk9aYcpGZjQkd6bHeWewHI0L6NOCprDxjOIRDmbTAmbLK5wgWG07b2qvaEOg62EJMinpPkBbVIawI/s371/7.jpeg",
+      "kind": "image",
+      "category": "kultum",
+      "pages": [
+        "https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html",
+        "https://www.pcmcepu.com/2025/05/ahmad-furqony-sag-mpdi.html",
+        "https://www.pcmcepu.com/2025/05/ahmad-furqony-sag-mpdi.html"
+      ],
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427287/7_ch7ui7.jpg",
+      "public_id": "7_ch7ui7",
+      "resource_type": "image",
+      "status": "migrated"
+    },
+    {
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheYaMc4pCXRrH6SYoTOp3rRGG6lxxXRNob8-ctCTHlCh1FjWqyYepp971R2Dys4AgXLFsEfc_3M8n-lpE-vtTZg8i1AOa2uYOU01jFGxiTgZ-MRuIJblG-MGXO0kwqra8vqISxiys66tCMObcuSV21UEpSVai0I10XYuT1smE5AWt2WAXw5QwYBYc8OrM/s386/8.jpeg",
+      "kind": "image",
+      "category": "kultum",
+      "pages": [
+        "https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html",
+        "https://www.pcmcepu.com/2025/05/nur-sahlul-mubarok-shi.html",
+        "https://www.pcmcepu.com/2025/05/nur-sahlul-mubarok-shi.html"
+      ],
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427287/8_yfxmhw.jpg",
+      "public_id": "8_yfxmhw",
+      "resource_type": "image",
+      "status": "migrated"
+    },
+    {
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUeaPri4hYaqC9T5vFu1qlEw40Pdvy41DBGg2_DNSVek7Ohk1VT2gyr7W3JiEO2CQj9ZOxHyVvXdElS7IRzFYq7BKjAuEUbrVRNH_Vuye-LVpUvTgZarbUQLpZW51qWGEc6Vo9wnibAIERAiy77aiaY2iI3eWsWdGoQ3WefANwIRV1QT6gnLO4EajXG4E/s392/9.jpeg",
+      "kind": "image",
+      "category": "kultum",
+      "pages": [
+        "https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html",
+        "https://www.pcmcepu.com/2025/05/drs-budi-prasetyo.html",
+        "https://www.pcmcepu.com/2025/05/drs-budi-prasetyo.html"
+      ],
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427288/9_jknygx.jpg",
+      "public_id": "9_jknygx",
+      "resource_type": "image",
+      "status": "migrated"
+    },
+    {
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDwuL17tVwC-c8Levz5nPgrJf5Sx_kXXX1V9plhyn9gIJD2S0Ths4wor2ImUEYHNwMLoJQUnDxehEZ_brX_OIf-kIZEvZYDVKprpBNOcicp6_OchXl2pVp_wWP_CUxXf15cvGusdGh2eT8hBLLtr2QMfwJDdm2agWZhe9m5rjjWAvDjT_tz3KETC-Pwfk/s389/10.jpeg",
+      "kind": "image",
+      "category": "kultum",
+      "pages": [
+        "https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html"
+      ],
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427289/10_wwmgkr.jpg",
+      "public_id": "10_wwmgkr",
+      "resource_type": "image",
+      "status": "migrated"
+    },
+    {
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgd280dn4LDA3HA_BH7ncLCSRnhMrCfQ5V7CkOYki_XhXA4Ih6HWfxXtMTl5i5-son3nmQ8YlR6GIxxCERq3ITIpSZDm8rtgQ6Pokf31qgC5EjElV1SMCj9HfPmuOGk2mImutKEz2PmGMaO7WaJiU14VFzbNy8c5-n8pxn8cQ7VZO-uq1VBHOv_fsLDv5s/s394/11.jpeg",
+      "kind": "image",
+      "category": "kultum",
+      "pages": [
+        "https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html"
+      ],
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427290/11_vzxyus.jpg",
+      "public_id": "11_vzxyus",
+      "resource_type": "image",
+      "status": "migrated"
+    },
+    {
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGMUohnHps04WCypTlgsVcT2I6pyF9MITCFZ-_vgIiyCFx_8ta272KAtHnavar-qwdRHgNK1D38fbbxE7c3TbGaCE5SJkdAYtfy127YS2kDQICSSZH3nm6Ugagp95b_598o0j969e73Gy-1hCuQbl3oO6m5NTLmvSpTU0-XytXCzgwzCPnY7TnslOlvl8/s394/12.jpg",
+      "kind": "image",
+      "category": "kultum",
+      "pages": [
+        "https://www.pcmcepu.com/2025/05/pleno-pcm-cepu-periode-2022-2027.html",
+        "https://www.pcmcepu.com/2025/05/drs-h-mariya-mpd.html",
+        "https://www.pcmcepu.com/2025/05/drs-h-mariya-mpd.html"
+      ],
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427291/12_vlbptw.jpg",
+      "public_id": "12_vlbptw",
+      "resource_type": "image",
+      "status": "migrated"
+    },
+    {
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigcUkXt7fw5HtduBboszBzyYrp5Prbq5Sl8neIEMV3U2_btlJosKKvBRzckqLdOBqgiYbfJDV26aI5uAcFJ4b88UiL7S5UlRVXJus1MZ9qo-ZFW8-c1oOuHHVVdrxe7WuPXhDy_z5DbENzUwUArirz0doftKbEmf-81zOZ_n010p6MlKbA2eRTfUOlvyQ/w600-h337-p-k-no-nu/lazis%201.jpeg",
+      "kind": "image",
+      "category": "kultum",
+      "pages": [
+        "https://www.pcmcepu.com/2026/03/muhammadiyah-peduli-yatim-piatu.html"
+      ],
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1796639444/lazis_201_qvgnnt.jpg",
+      "public_id": "lazis_201_qvgnnt",
+      "resource_type": "image",
+      "status": "migrated"
+    },
+    {
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigcUkXt7fw5HtduBboszBzyYrp5Prbq5Sl8neIEMV3U2_btlJosKKvBRzckqLdOBqgiYbfJDV26aI5uAcFJ4b88UiL7S5UlRVXJus1MZ9qo-ZFW8-c1oOuHHVVdrxe7WuPXhDy_z5DbENzUwUArirz0doftKbEmf-81zOZ_n010p6MlKbA2eRTfUOlvyQ/w90-h90-p-k-no-nu/lazis%201.jpeg",
+      "kind": "image",
+      "category": "kultum",
+      "pages": [
+        "https://www.pcmcepu.com/2026/03/muhammadiyah-peduli-yatim-piatu.html",
+        "https://www.pcmcepu.com/2026/03/muhammadiyah-peduli-yatim-piatu.html"
+      ],
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1796639445/lazis_201_dt0qen.jpg",
+      "public_id": "lazis_201_dt0qen",
+      "resource_type": "image",
+      "status": "migrated"
+    },
+    {
+      "source": "https://pinterest.com/pin/create/button/?url=https://www.pcmcepu.com/2026/03/muhammadiyah-peduli-yatim-piatu.html&media=https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigcUkXt7fw5HtduBboszBzyYrp5Prbq5Sl8neIEMV3U2_btlJosKKvBRzckqLdOBqgiYbfJDV26aI5uAcFJ4b88UiL7S5UlRVXJus1MZ9qo-ZFW8-c1oOuHHVVdrxe7WuPXhDy_z5DbENzUwUArirz0doftKbEmf-81zOZ_n010p6MlKbA2eRTfUOlvyQ/w1600/lazis%201.jpeg",
+      "kind": "image",
+      "category": "kultum",
+      "pages": [
+        "https://www.pcmcepu.com/2026/03/muhammadiyah-peduli-yatim-piatu.html",
+        "https://www.pcmcepu.com/2026/03/muhammadiyah-peduli-yatim-piatu.html"
       ],
       "status": "fallback",
-      "error": "Cloudinary 404: {'error': {'message': 'Resource not found - Error in loading https://pinterest.com/pin/create/button/?url=https://www.pcmcepu.com/2026/07/siasat-mbah-topo-kaderisasi-muhammadiyah-cepu.html&media=https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgl5YYD8GztpMTcXKNfVY6GPFM_s5SbThwEy3MkKEBY34b8nzeJXzVvsrJoImSnH3oiuf6mbODa4T0ngODbNcSNV9ZNwz19aaSJ5-yO09n5UBVO-X0kffb17-41q7_nrLC_7KlzKP7dp0mRgS1CXY7nCtVPVxdb9awZ0Y7Wol1N-UI39jhUZYvEG5oBFI06/w1600/ilustrasi-estafet-kaderisasi-muhammadiyah-cepu-mbah-topo-editorial-sketch.jpg - HTML response'}}"
+      "error": "Cloudinary 404: {'error': {'message': 'Resource not found - Error in loading https://pinterest.com/pin/create/button/?url=https://www.pcmcepu.com/2026/03/muhammadiyah-peduli-yatim-piatu.html&media=https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigcUkXt7fw5HtduBboszBzyYrp5Prbq5Sl8neIEMV3U2_btlJosKKvBRzckqLdOBqgiYbfJDV26aI5uAcFJ4b88UiL7S5UlRVXJus1MZ9qo-ZFW8-c1oOuHHVVdrxe7WuPXhDy_z5DbENzUwUArirz0doftKbEmf-81zOZ_n010p6MlKbA2eRTfUOlvyQ/w1600/lazis%201.jpeg - HTML response'}}"
     },
     {
-      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgl5YYD8GztpMTcXKNfVY6GPFM_s5SbThwEy3MkKEBY34b8nzeJXzVvsrJoImSnH3oiuf6mbODa4T0ngODbNcSNV9ZNwz19aaSJ5-yO09n5UBVO-X0kffb17-41q7_nrLC_7KlzKP7dp0mRgS1CXY7nCtVPVxdb9awZ0Y7Wol1N-UI39jhUZYvEG5oBFI06/s1448/ilustrasi-estafet-kaderisasi-muhammadiyah-cepu-mbah-topo-editorial-sketch.jpg",
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigcUkXt7fw5HtduBboszBzyYrp5Prbq5Sl8neIEMV3U2_btlJosKKvBRzckqLdOBqgiYbfJDV26aI5uAcFJ4b88UiL7S5UlRVXJus1MZ9qo-ZFW8-c1oOuHHVVdrxe7WuPXhDy_z5DbENzUwUArirz0doftKbEmf-81zOZ_n010p6MlKbA2eRTfUOlvyQ/s1280/lazis%201.jpeg",
       "kind": "image",
       "category": "kultum",
       "pages": [
-        "https://www.pcmcepu.com/2026/07/siasat-mbah-topo-kaderisasi-muhammadiyah-cepu.html"
+        "https://www.pcmcepu.com/2026/03/muhammadiyah-peduli-yatim-piatu.html"
       ],
-      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1796034863/ilustrasi-estafet-kaderisasi-muhammadiyah-cepu-mbah-topo-editorial-sketch_sb9svx.jpg",
-      "public_id": "ilustrasi-estafet-kaderisasi-muhammadiyah-cepu-mbah-topo-editorial-sketch_sb9svx",
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1796639446/lazis_201_a6hmrk.jpg",
+      "public_id": "lazis_201_a6hmrk",
       "resource_type": "image",
       "status": "migrated"
     },
     {
-      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgl5YYD8GztpMTcXKNfVY6GPFM_s5SbThwEy3MkKEBY34b8nzeJXzVvsrJoImSnH3oiuf6mbODa4T0ngODbNcSNV9ZNwz19aaSJ5-yO09n5UBVO-X0kffb17-41q7_nrLC_7KlzKP7dp0mRgS1CXY7nCtVPVxdb9awZ0Y7Wol1N-UI39jhUZYvEG5oBFI06/w400-h300/ilustrasi-estafet-kaderisasi-muhammadiyah-cepu-mbah-topo-editorial-sketch.jpg",
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigcUkXt7fw5HtduBboszBzyYrp5Prbq5Sl8neIEMV3U2_btlJosKKvBRzckqLdOBqgiYbfJDV26aI5uAcFJ4b88UiL7S5UlRVXJus1MZ9qo-ZFW8-c1oOuHHVVdrxe7WuPXhDy_z5DbENzUwUArirz0doftKbEmf-81zOZ_n010p6MlKbA2eRTfUOlvyQ/w640-h360/lazis%201.jpeg",
       "kind": "image",
       "category": "kultum",
       "pages": [
-        "https://www.pcmcepu.com/2026/07/siasat-mbah-topo-kaderisasi-muhammadiyah-cepu.html"
+        "https://www.pcmcepu.com/2026/03/muhammadiyah-peduli-yatim-piatu.html"
       ],
-      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1796034864/ilustrasi-estafet-kaderisasi-muhammadiyah-cepu-mbah-topo-editorial-sketch_c2vtnf.jpg",
-      "public_id": "ilustrasi-estafet-kaderisasi-muhammadiyah-cepu-mbah-topo-editorial-sketch_c2vtnf",
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1796639447/lazis_201_ekstnt.jpg",
+      "public_id": "lazis_201_ekstnt",
       "resource_type": "image",
       "status": "migrated"
     },
     {
-      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBEI5l29ECHatiE5MRX27V82sM77GzW2xUEIGHX2p4M5pOLwln48tq8WvEIbQ7ez5YkCWUoZnNiD4N6BWuoYhFtk5kLJ0gIm77CUxUh7IKP1WmH7677P486-afvqPE4s6KwSQTUSlaJ9uiRgmS3aQfyZhNJij6oTsXg9ejcurO0x6mTh9JYzurM2hM1To/s16000/noimage.webp",
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjEYKKKKnr6oJzKUWT5dFF3_xTFPI8EvJFzNrtOVWqOZzJ6hbe5D2w-W7Hk93QEfK4rX0Xob-6lhQo0quqxvj2t5UgZbYyrpE820xdEUvpPGWE9AElvtPRfsAKcG-VuiYp-__s8h5FaP1JpINBBItaJno1v2ZqS26YtCwPr3u5EtnFBs_PdQnkZbQSmdGQ/s1280/lazis%205.jpeg",
       "kind": "image",
-      "category": "al-quran",
+      "category": "kultum",
       "pages": [
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-al-fatihah-ayat-1-7.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-al-fatihah-ayat-1-7.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-al-fatihah-ayat-1-7.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-al-baqarah-ayat-1-286.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-al-baqarah-ayat-1-286.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-al-baqarah-ayat-1-286.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-4-nisa-ayat-1-176.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-4-nisa-ayat-1-176.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-4-nisa-ayat-1-176.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-6-al-anam-ayat-1-165.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-6-al-anam-ayat-1-165.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-6-al-anam-ayat-1-165.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-7-al-araf-ayat-1-206.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-7-al-araf-ayat-1-206.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-7-al-araf-ayat-1-206.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-10-yunus-ayat-1-109.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-10-yunus-ayat-1-109.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-10-yunus-ayat-1-109.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-11-hud-ayat-1-123.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-11-hud-ayat-1-123.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-11-hud-ayat-1-123.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-12-yusuf-ayat-1-111.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-12-yusuf-ayat-1-111.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-12-yusuf-ayat-1-111.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-13-ar-rad-ayat-1-43.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-13-ar-rad-ayat-1-43.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-13-ar-rad-ayat-1-43.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-14-ibrahim-ayat-1-52.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-14-ibrahim-ayat-1-52.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-14-ibrahim-ayat-1-52.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-15-al-hijr-ayat-1-99.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-15-al-hijr-ayat-1-99.html",
-        "https://www.pcmcepu.com/2026/02/al-quran-surah-15-al-hijr-ayat-1-99.html",
-        "https://www.pcmcepu.com/search/label/quranmu?&max-results=6",
-        "https://www.pcmcepu.com/search/label/quranmu?&max-results=6",
-        "https://www.pcmcepu.com/search/label/quranmu?&max-results=6",
-        "https://www.pcmcepu.com/search/label/quranmu?&max-results=6",
-        "https://www.pcmcepu.com/search/label/quranmu?&max-results=6",
-        "https://www.pcmcepu.com/search/label/quranmu?&max-results=6"
+        "https://www.pcmcepu.com/2026/03/muhammadiyah-peduli-yatim-piatu.html"
       ],
-      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1795427663/noimage_go3rqz.jpg",
-      "public_id": "noimage_go3rqz",
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1796639447/lazis_205_efkf3i.jpg",
+      "public_id": "lazis_205_efkf3i",
+      "resource_type": "image",
+      "status": "migrated"
+    },
+    {
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjEYKKKKnr6oJzKUWT5dFF3_xTFPI8EvJFzNrtOVWqOZzJ6hbe5D2w-W7Hk93QEfK4rX0Xob-6lhQo0quqxvj2t5UgZbYyrpE820xdEUvpPGWE9AElvtPRfsAKcG-VuiYp-__s8h5FaP1JpINBBItaJno1v2ZqS26YtCwPr3u5EtnFBs_PdQnkZbQSmdGQ/s320/lazis%205.jpeg",
+      "kind": "image",
+      "category": "kultum",
+      "pages": [
+        "https://www.pcmcepu.com/2026/03/muhammadiyah-peduli-yatim-piatu.html"
+      ],
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1796639448/lazis_205_gpgwsv.jpg",
+      "public_id": "lazis_205_gpgwsv",
+      "resource_type": "image",
+      "status": "migrated"
+    },
+    {
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj5sh92obVYR76Kwl0GAnLohbhuv7j90CA9y7Bj77hGYYdLTrXCG1sMxK8FyU-5-RoF3jRVX-GZeS2vY1dzUFQptGvnL-W7UUQZP-GT1Ws6HSjhwzrtlOGIrXIC9tk_S1xP3T6zR7RNda-9GRpxvTTrux2iYUsvef6LJVtu_A0XWNdh0pdTctELgjR6V-Q/s1280/lazis%204.jpeg",
+      "kind": "image",
+      "category": "kultum",
+      "pages": [
+        "https://www.pcmcepu.com/2026/03/muhammadiyah-peduli-yatim-piatu.html"
+      ],
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1796639449/lazis_204_buu3fn.jpg",
+      "public_id": "lazis_204_buu3fn",
+      "resource_type": "image",
+      "status": "migrated"
+    },
+    {
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj5sh92obVYR76Kwl0GAnLohbhuv7j90CA9y7Bj77hGYYdLTrXCG1sMxK8FyU-5-RoF3jRVX-GZeS2vY1dzUFQptGvnL-W7UUQZP-GT1Ws6HSjhwzrtlOGIrXIC9tk_S1xP3T6zR7RNda-9GRpxvTTrux2iYUsvef6LJVtu_A0XWNdh0pdTctELgjR6V-Q/s320/lazis%204.jpeg",
+      "kind": "image",
+      "category": "kultum",
+      "pages": [
+        "https://www.pcmcepu.com/2026/03/muhammadiyah-peduli-yatim-piatu.html"
+      ],
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1796639450/lazis_204_dhkhan.jpg",
+      "public_id": "lazis_204_dhkhan",
+      "resource_type": "image",
+      "status": "migrated"
+    },
+    {
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-nqV35159wTyI9g-Ju_vTXUnEBOsmo6OSu5LPCKglPA1e488HKDv3MDQCVjpvrAmzRpr0eQrN_BG9WitWUWuQ8Y3eNA5unSgVF5BC987FPIQtwgq-i-qjrCos8z24T3UBnKnfe1wq31E3HTXMgOrQLXs2M7cMkzjhuanJ65I8F3-m3lYk6H9ygrrgcnY/s1280/lazis%203.jpeg",
+      "kind": "image",
+      "category": "kultum",
+      "pages": [
+        "https://www.pcmcepu.com/2026/03/muhammadiyah-peduli-yatim-piatu.html"
+      ],
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1796639451/lazis_203_n0bzeo.jpg",
+      "public_id": "lazis_203_n0bzeo",
+      "resource_type": "image",
+      "status": "migrated"
+    },
+    {
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-nqV35159wTyI9g-Ju_vTXUnEBOsmo6OSu5LPCKglPA1e488HKDv3MDQCVjpvrAmzRpr0eQrN_BG9WitWUWuQ8Y3eNA5unSgVF5BC987FPIQtwgq-i-qjrCos8z24T3UBnKnfe1wq31E3HTXMgOrQLXs2M7cMkzjhuanJ65I8F3-m3lYk6H9ygrrgcnY/s320/lazis%203.jpeg",
+      "kind": "image",
+      "category": "kultum",
+      "pages": [
+        "https://www.pcmcepu.com/2026/03/muhammadiyah-peduli-yatim-piatu.html"
+      ],
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1796639452/lazis_203_aumm1o.jpg",
+      "public_id": "lazis_203_aumm1o",
+      "resource_type": "image",
+      "status": "migrated"
+    },
+    {
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0Fbwn3hez6wxoUHXyR7JRnakHko3DrXm5xzOwssag5AN53uLpmR5UO9dGp3HGF-st8OQF_sSJEkPRSkBip1B5G3EkP6XeMy0l6LMctkAk-DZZXT6mZmbmKtkfnVA6gbQGVV3lqDk6BcosubTrc0iTwRbz7euZzTvL4Y2uO0nc4oVFDaiyyiOrEwMdZE0/s1280/lazis%202.jpeg",
+      "kind": "image",
+      "category": "kultum",
+      "pages": [
+        "https://www.pcmcepu.com/2026/03/muhammadiyah-peduli-yatim-piatu.html"
+      ],
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1796639453/lazis_202_wxnyg7.jpg",
+      "public_id": "lazis_202_wxnyg7",
+      "resource_type": "image",
+      "status": "migrated"
+    },
+    {
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0Fbwn3hez6wxoUHXyR7JRnakHko3DrXm5xzOwssag5AN53uLpmR5UO9dGp3HGF-st8OQF_sSJEkPRSkBip1B5G3EkP6XeMy0l6LMctkAk-DZZXT6mZmbmKtkfnVA6gbQGVV3lqDk6BcosubTrc0iTwRbz7euZzTvL4Y2uO0nc4oVFDaiyyiOrEwMdZE0/s320/lazis%202.jpeg",
+      "kind": "image",
+      "category": "kultum",
+      "pages": [
+        "https://www.pcmcepu.com/2026/03/muhammadiyah-peduli-yatim-piatu.html"
+      ],
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1796639453/lazis_202_mzxy7x.jpg",
+      "public_id": "lazis_202_mzxy7x",
+      "resource_type": "image",
+      "status": "migrated"
+    },
+    {
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8FhElEsnY7WHT00FZYWDLdRBKSB-3OFpsMhXpQoeoseVeAHCC1wTNgdVQRTcd943KaaQBKOWjLxdViptkJ0I4bpUJM1bBl_bU35Ly_B_Q1sx9ZHnqB60M3mlWDI-ihvSZbmxj9rm2P1zirInEmbALUSjgES9Hk6tlml5uhBkkseVzY3ZDpxYIICc0kWI/w600-h337-p-k-no-nu/12.png",
+      "kind": "image",
+      "category": "kultum",
+      "pages": [
+        "https://www.pcmcepu.com/2025/03/pcm-cepu-turut-berduka-cita-atas.html"
+      ],
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1796639454/12_ca7yr1.png",
+      "public_id": "12_ca7yr1",
+      "resource_type": "image",
+      "status": "migrated"
+    },
+    {
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8FhElEsnY7WHT00FZYWDLdRBKSB-3OFpsMhXpQoeoseVeAHCC1wTNgdVQRTcd943KaaQBKOWjLxdViptkJ0I4bpUJM1bBl_bU35Ly_B_Q1sx9ZHnqB60M3mlWDI-ihvSZbmxj9rm2P1zirInEmbALUSjgES9Hk6tlml5uhBkkseVzY3ZDpxYIICc0kWI/w90-h90-p-k-no-nu/12.png",
+      "kind": "image",
+      "category": "kultum",
+      "pages": [
+        "https://www.pcmcepu.com/2025/03/pcm-cepu-turut-berduka-cita-atas.html",
+        "https://www.pcmcepu.com/2025/03/pcm-cepu-turut-berduka-cita-atas.html"
+      ],
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1796639455/12_pwbxnq.png",
+      "public_id": "12_pwbxnq",
+      "resource_type": "image",
+      "status": "migrated"
+    },
+    {
+      "source": "https://pinterest.com/pin/create/button/?url=https://www.pcmcepu.com/2025/03/pcm-cepu-turut-berduka-cita-atas.html&media=https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8FhElEsnY7WHT00FZYWDLdRBKSB-3OFpsMhXpQoeoseVeAHCC1wTNgdVQRTcd943KaaQBKOWjLxdViptkJ0I4bpUJM1bBl_bU35Ly_B_Q1sx9ZHnqB60M3mlWDI-ihvSZbmxj9rm2P1zirInEmbALUSjgES9Hk6tlml5uhBkkseVzY3ZDpxYIICc0kWI/w1600/12.png",
+      "kind": "image",
+      "category": "kultum",
+      "pages": [
+        "https://www.pcmcepu.com/2025/03/pcm-cepu-turut-berduka-cita-atas.html",
+        "https://www.pcmcepu.com/2025/03/pcm-cepu-turut-berduka-cita-atas.html"
+      ],
+      "status": "fallback",
+      "error": "Cloudinary 404: {'error': {'message': 'Resource not found - Error in loading https://pinterest.com/pin/create/button/?url=https://www.pcmcepu.com/2025/03/pcm-cepu-turut-berduka-cita-atas.html&media=https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8FhElEsnY7WHT00FZYWDLdRBKSB-3OFpsMhXpQoeoseVeAHCC1wTNgdVQRTcd943KaaQBKOWjLxdViptkJ0I4bpUJM1bBl_bU35Ly_B_Q1sx9ZHnqB60M3mlWDI-ihvSZbmxj9rm2P1zirInEmbALUSjgES9Hk6tlml5uhBkkseVzY3ZDpxYIICc0kWI/w1600/12.png - HTML response'}}"
+    },
+    {
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8FhElEsnY7WHT00FZYWDLdRBKSB-3OFpsMhXpQoeoseVeAHCC1wTNgdVQRTcd943KaaQBKOWjLxdViptkJ0I4bpUJM1bBl_bU35Ly_B_Q1sx9ZHnqB60M3mlWDI-ihvSZbmxj9rm2P1zirInEmbALUSjgES9Hk6tlml5uhBkkseVzY3ZDpxYIICc0kWI/s1080/12.png",
+      "kind": "image",
+      "category": "kultum",
+      "pages": [
+        "https://www.pcmcepu.com/2025/03/pcm-cepu-turut-berduka-cita-atas.html"
+      ],
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1796639456/12_d4ycsh.png",
+      "public_id": "12_d4ycsh",
+      "resource_type": "image",
+      "status": "migrated"
+    },
+    {
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8FhElEsnY7WHT00FZYWDLdRBKSB-3OFpsMhXpQoeoseVeAHCC1wTNgdVQRTcd943KaaQBKOWjLxdViptkJ0I4bpUJM1bBl_bU35Ly_B_Q1sx9ZHnqB60M3mlWDI-ihvSZbmxj9rm2P1zirInEmbALUSjgES9Hk6tlml5uhBkkseVzY3ZDpxYIICc0kWI/s320/12.png",
+      "kind": "image",
+      "category": "kultum",
+      "pages": [
+        "https://www.pcmcepu.com/2025/03/pcm-cepu-turut-berduka-cita-atas.html"
+      ],
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1796639457/12_ynfpum.png",
+      "public_id": "12_ynfpum",
+      "resource_type": "image",
+      "status": "migrated"
+    },
+    {
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEix-8zekxfLzynQBXSYhQewGBZxGUwfZKTwMD61YjdI9x7kd-EPwG0RQYIAIw-IPehK-0hVcDh_d5HG1O3sKWBHl-U3tNpwqfAYBzIJwsjj2qKyDFNRxFDJVvw-JLYrD_ifK9xWLYkjy8LCw8x4P01s1dWzIcldgKMbH17VW2Rwjs4giKq-__7CSYV8z0AR/w600-h337-p-k-no-nu/pembentukan-tim-pelestarian-lingkungan-pcm-cepu.jpeg",
+      "kind": "image",
+      "category": "kultum",
+      "pages": [
+        "https://www.pcmcepu.com/2026/09/pembentukan-tim-pelestarian-lingkungan-pcm-cepu.html"
+      ],
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1796639457/pembentukan-tim-pelestarian-lingkungan-pcm-cepu_lcoohy.jpg",
+      "public_id": "pembentukan-tim-pelestarian-lingkungan-pcm-cepu_lcoohy",
+      "resource_type": "image",
+      "status": "migrated"
+    },
+    {
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEix-8zekxfLzynQBXSYhQewGBZxGUwfZKTwMD61YjdI9x7kd-EPwG0RQYIAIw-IPehK-0hVcDh_d5HG1O3sKWBHl-U3tNpwqfAYBzIJwsjj2qKyDFNRxFDJVvw-JLYrD_ifK9xWLYkjy8LCw8x4P01s1dWzIcldgKMbH17VW2Rwjs4giKq-__7CSYV8z0AR/w90-h90-p-k-no-nu/pembentukan-tim-pelestarian-lingkungan-pcm-cepu.jpeg",
+      "kind": "image",
+      "category": "kultum",
+      "pages": [
+        "https://www.pcmcepu.com/2026/09/pembentukan-tim-pelestarian-lingkungan-pcm-cepu.html",
+        "https://www.pcmcepu.com/2026/09/pembentukan-tim-pelestarian-lingkungan-pcm-cepu.html"
+      ],
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1796639458/pembentukan-tim-pelestarian-lingkungan-pcm-cepu_c3reec.jpg",
+      "public_id": "pembentukan-tim-pelestarian-lingkungan-pcm-cepu_c3reec",
+      "resource_type": "image",
+      "status": "migrated"
+    },
+    {
+      "source": "https://pinterest.com/pin/create/button/?url=https://www.pcmcepu.com/2026/09/pembentukan-tim-pelestarian-lingkungan-pcm-cepu.html&media=https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEix-8zekxfLzynQBXSYhQewGBZxGUwfZKTwMD61YjdI9x7kd-EPwG0RQYIAIw-IPehK-0hVcDh_d5HG1O3sKWBHl-U3tNpwqfAYBzIJwsjj2qKyDFNRxFDJVvw-JLYrD_ifK9xWLYkjy8LCw8x4P01s1dWzIcldgKMbH17VW2Rwjs4giKq-__7CSYV8z0AR/w1600/pembentukan-tim-pelestarian-lingkungan-pcm-cepu.jpeg",
+      "kind": "image",
+      "category": "kultum",
+      "pages": [
+        "https://www.pcmcepu.com/2026/09/pembentukan-tim-pelestarian-lingkungan-pcm-cepu.html",
+        "https://www.pcmcepu.com/2026/09/pembentukan-tim-pelestarian-lingkungan-pcm-cepu.html"
+      ],
+      "status": "fallback",
+      "error": "Cloudinary 404: {'error': {'message': 'Resource not found - Error in loading https://pinterest.com/pin/create/button/?url=https://www.pcmcepu.com/2026/09/pembentukan-tim-pelestarian-lingkungan-pcm-cepu.html&media=https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEix-8zekxfLzynQBXSYhQewGBZxGUwfZKTwMD61YjdI9x7kd-EPwG0RQYIAIw-IPehK-0hVcDh_d5HG1O3sKWBHl-U3tNpwqfAYBzIJwsjj2qKyDFNRxFDJVvw-JLYrD_ifK9xWLYkjy8LCw8x4P01s1dWzIcldgKMbH17VW2Rwjs4giKq-__7CSYV8z0AR/w1600/pembentukan-tim-pelestarian-lingkungan-pcm-cepu.jpeg - HTML response'}}"
+    },
+    {
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEix-8zekxfLzynQBXSYhQewGBZxGUwfZKTwMD61YjdI9x7kd-EPwG0RQYIAIw-IPehK-0hVcDh_d5HG1O3sKWBHl-U3tNpwqfAYBzIJwsjj2qKyDFNRxFDJVvw-JLYrD_ifK9xWLYkjy8LCw8x4P01s1dWzIcldgKMbH17VW2Rwjs4giKq-__7CSYV8z0AR/s1280/pembentukan-tim-pelestarian-lingkungan-pcm-cepu.jpeg",
+      "kind": "image",
+      "category": "kultum",
+      "pages": [
+        "https://www.pcmcepu.com/2026/09/pembentukan-tim-pelestarian-lingkungan-pcm-cepu.html"
+      ],
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1796639461/pembentukan-tim-pelestarian-lingkungan-pcm-cepu_d5hhir.jpg",
+      "public_id": "pembentukan-tim-pelestarian-lingkungan-pcm-cepu_d5hhir",
+      "resource_type": "image",
+      "status": "migrated"
+    },
+    {
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEix-8zekxfLzynQBXSYhQewGBZxGUwfZKTwMD61YjdI9x7kd-EPwG0RQYIAIw-IPehK-0hVcDh_d5HG1O3sKWBHl-U3tNpwqfAYBzIJwsjj2qKyDFNRxFDJVvw-JLYrD_ifK9xWLYkjy8LCw8x4P01s1dWzIcldgKMbH17VW2Rwjs4giKq-__7CSYV8z0AR/w400-h225/pembentukan-tim-pelestarian-lingkungan-pcm-cepu.jpeg",
+      "kind": "image",
+      "category": "kultum",
+      "pages": [
+        "https://www.pcmcepu.com/2026/09/pembentukan-tim-pelestarian-lingkungan-pcm-cepu.html"
+      ],
+      "cloudinary_url": "https://res.cloudinary.com/v6hqki7m/image/upload/v1796639461/pembentukan-tim-pelestarian-lingkungan-pcm-cepu_mfok6o.jpg",
+      "public_id": "pembentukan-tim-pelestarian-lingkungan-pcm-cepu_mfok6o",
       "resource_type": "image",
       "status": "migrated"
     }
